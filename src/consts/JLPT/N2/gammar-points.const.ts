@@ -14,6 +14,7 @@ export interface GrammarExplanation {
   };
   explanation: string;
   level: Level;
+  category?: string;
 }
 
 
@@ -811,9 +812,9 @@ export const grammarPoints: GrammarExplanation[] = [
   },
   {
     id: '106',
-    rule: ['Noun'],
+    rule: ['Noun'], //TODO: add to N1 word example sentence
     pattern: ['に至るまで'],
-    explanation: "up to the point of ~・even ~・all the way up to ~ \n\nused to express that something has reached a certain level or extent, often indicating that it has reached a significant or surprising point, that something extends to the very end, last detail, or extreme point of a range.\n\nIt emphasizes: the extent or degree to which something has reached, often highlighting a surprising or noteworthy outcome. That everything, including the final or least expected item, is included.",
+    explanation: "up to the point of ~・even ~・all the way up to ~ [ 〜までも（範囲が広いことを言いたい時に使う） ] \n\nused to express that something has reached a certain level or extent, often indicating that it has reached a significant or surprising point, that something extends to the very end, last detail, or extreme point of a range.\n\nIt emphasizes: the extent or degree to which something has reached, often highlighting a surprising or noteworthy outcome. That everything, including the final or least expected item, is included.",
     level: 'N2',
   },
   {
@@ -1158,19 +1159,21 @@ export const grammarPoints: GrammarExplanation[] = [
     level: 'N2',
   },
   {
-    id: '153',
+    id: '153', //TODO: Add example sentences to N1 vocabs
     rule: ['V. る'],
     pattern: ['べく'],
-    explanation: "in order to ~・for the purpose of ~・so as to ~\n\nUsed to express the purpose or intention of an action. It is a formal, written equivalent of 〜ために.\n\nIt expresses purpose or intention and is typically used in: formal writing, news, speeches, business documents and literature.\n\nする → するべく・すべく\n\n\nThere is also the expression 〜べくして〜, meaning 'inevitably...' / 'as expected...', but it is a separate grammar pattern from 〜べく",
+    explanation: "in order to ~・for the purpose of ~・so as to ~ [ ～するため（強い意志がある！） ] \n\nUsed to express the purpose or intention of an action. It is a formal, written equivalent of 〜ために.\n\nIt expresses purpose or intention and is typically used in: formal writing, news, speeches, business documents and literature.\n\nする → するべく・すべく\n\n\nThere is also the expression 〜べくして〜, meaning 'inevitably...' / 'as expected...', but it is a separate grammar pattern from 〜べく",
     level: 'N2',
+    category: '目的・禁止・手段・対比・強制',
   },
   {
     id: '154',
     rule: ['V. る'],
     pattern: ['べくして'],
     rule2: ['V. た'],
-    explanation: "inevitably ~・as expected ~・bound to ~\n\nUsed to express that a result was inevitable because of the circumstances or conditions leading up to it.\n\nIt expresses that the outcome was unavoidable or inevitable because all the necessary conditions were already in place.\nIt often carries the nuance of 'this couldn't have turned out any other way.'\n\nThe first verb expresses what was naturally expected or destined to happen, and the second clause states the inevitable result.\n\nA very common form is where the same verb is repeated on both sides of the pattern.\nThis repetition emphasizes that the result was exactly what the circumstances naturally led to.\n\n彼は成功するべくして成功した。 His success was inevitable.",
+    explanation: "inevitably ~・as expected ~・bound to ~ [ ～は当然の結果だ ]\n\nUsed to express that a result was inevitable because of the circumstances or conditions leading up to it.\n\nIt expresses that the outcome was unavoidable or inevitable because all the necessary conditions were already in place.\nIt often carries the nuance of 'this couldn't have turned out any other way.'\n\nThe first verb expresses what was naturally expected or destined to happen, and the second clause states the inevitable result.\n\nA very common form is where the same verb is repeated on both sides of the pattern.\nThis repetition emphasizes that the result was exactly what the circumstances naturally led to.\n\n彼は成功するべくして成功した。 His success was inevitable.",
     level: 'N1',
+    category: '目的・禁止・手段・対比・強制',
   },
   {
     id: '155',
@@ -1180,10 +1183,10 @@ export const grammarPoints: GrammarExplanation[] = [
     level: 'N2',
   },
   {
-    id: '156',
+    id: '156', //TODO: Add example sentences to N1 vocabs
     rule: ['Noun'],
     pattern: ['を皮切りに', 'を皮切りとして', 'を皮切りにして'],
-    explanation: "starting with ~・beginning with ~・as the first of a series ~\n\nUsed to express that something marks the beginning of a series of similar events, actions, or activities that continue afterward.\n\nIt indicates that one event serves as the starting point of a continuous series of related events.\n\nIt is often used in contexts such as: concert tours, campaigns, product launches, events, business expansions\n\nCompare:\n・〜を皮切りに (the first of a continuing series)\n・〜をはじめとして (introduces representative examples)\n・〜をきっかけに (a turning point or trigger)",
+    explanation: "starting with ~・beginning with ~・as the first of a series ~ [ 〜から始まって、次々に起こる ]\n\nUsed to express that something marks the beginning of a series of similar events, actions, or activities that continue afterward.\n\nIt indicates that one event serves as the starting point of a continuous series of related events.\n\nIt is often used in contexts such as: concert tours, campaigns, product launches, events, business expansions\n\nCompare:\n・〜を皮切りに (the first of a continuing series)\n・〜をはじめとして (introduces representative examples)\n・〜をきっかけに (a turning point or trigger)",
     level: 'N2',
   },
   {
@@ -1368,18 +1371,19 @@ export const grammarPoints: GrammarExplanation[] = [
     level: 'N2',
   },
   {
-    id: '181',
+    id: '181',//TODO: Add example sentences to N1 vocabs
     rule: ['_'],
     pattern: ['お越しになる'],
-    explanation: "to come・to visit\n\nA respectful expression used instead of 来る when referring to the actions of someone of higher status, a customer, or a guest.\n\nお越しになる is a 尊敬語 used to respectfully refer to someone coming or visiting.\n\nIt is very common in: business emails, customer service, event announcements, stores and restaurants, formal invitations\n\nCompare:\n・お越しになる ( Emphasizes visiting a place; very common in business and invitations )\n・お見えになる ( Emphasizes arrival; common at receptions, hotels, and announcements )\n・いらっしゃる ( The most general honorific verb )",
+    explanation: "to come・to visit [ 来る・引っ越して来る ]\n\nA respectful expression used instead of 来る when referring to the actions of someone of higher status, a customer, or a guest.\n\nお越しになる is a 尊敬語 used to respectfully refer to someone coming or visiting.\n\nIt is very common in: business emails, customer service, event announcements, stores and restaurants, formal invitations\n\nCompare:\n・お越しになる ( Emphasizes visiting a place; very common in business and invitations )\n・お見えになる ( Emphasizes arrival; common at receptions, hotels, and announcements )\n・いらっしゃる ( The most general honorific verb )",
     level: 'N2',
   },
   {
-    id: '182',
-    rule: ['お + V. ます Stem', 'ご + Noun'],
+    id: '182',//TODO: Add example sentences to N1 vocabs
+    rule: ['ご・お + V. ます Stem', 'ご・お + Noun'],
     pattern: ['願う'],
-    explanation: "please ~・we kindly ask that you ~\n\nA very polite and formal expression used to make requests in business, customer service, public announcements, and written notices.\n\nThis grammar expresses a formal request. It is more polite than: 〜てください or 〜てくださいませんか\nIt is commonly found in: business emails, public signs, government notices, manuals, announcements, customer service\n\nSame meaning as お・ご ~ + いただく・ください\n\nUsually used as ~お願えますでしょうか",
+    explanation: "please ~・we kindly ask that you ~ [ ～してください ]\n\nA very polite and formal expression used to make requests in business, customer service, public announcements, and written notices.\n\nThis grammar expresses a formal request. It is more polite than: 〜てください or 〜てくださいませんか\nIt is commonly found in: business emails, public signs, government notices, manuals, announcements, customer service\n\nSame meaning as お・ご ~ + いただく・ください\n\nUsually used as ~お願えますでしょうか",
     level: 'N2',
+    category: '敬語',
   },
   {
     id: '183',
@@ -1837,6 +1841,7 @@ export const grammarPoints: GrammarExplanation[] = [
     },
     explanation: "unacceptable for ~・unbecoming of ~・absolutely inappropriate for someone in the position of ~ [ 〜という立場では絶対に許されない ]\n\nUsed to say that a behavior, attitude, or situation is absolutely unacceptable for someone because it goes against the standards, responsibilities, or expected behavior of their position or role.\n\nThe noun before あるまじき is the person, position, role, or status that something is inappropriate for.\n\nIt is stronger than simply saying something is bad or inappropriate. It means that the behavior violates the standards or responsibilities expected of that person's position.\nIt implies that the person's behavior is so inappropriate that it violates what should be expected of someone in that position.\n\nIt is particularly common in formal writing, criticism, news, speeches, and serious statements.\nIt is often used for professional or social roles\nBecause it is quite formal and strong, it can sound dramatic or judgmental in ordinary conversation.\n\nこれは教師にあるまじき行為だ This is behavior absolutely unacceptable for a teacher\n\nCompare:\n・〜にあるまじき Absolutely unacceptable/unbecoming for someone in that position\n・〜にふさわしくない Not suitable/appropriate for ~ ( Much more neutral )\n・〜として許されない Unacceptable as a ~ ( focuses on the standards of the role )\n・〜べきではない Should not ~ ( general advice or judgment )",
     level: 'N1',
+    category: '目的・禁止・手段・対比・強制',
   },
   {
     id: '241',
@@ -1848,6 +1853,7 @@ export const grammarPoints: GrammarExplanation[] = [
     },
     explanation: "in contrast to ~・unlike ~・as opposed to ~・whereas ~ [ 〜とは反対に ]\n\nUsed to contrast two people, things, or situations, emphasizing that they are noticeably different or opposite from each other. It is often used when one side has a positive characteristic while the other has a negative one, or vice versa.\n\nIt often has the feeling that the difference is noticeable or striking, rather than merely pointing out two different facts. There is a stronger sense of 'look at the difference between them!'\n\nIt is more common in written/formal Japanese than casual conversation.\n\n〜に引き換え comes from the verb 引き換える, which means to exchange・trade one thing for another\nThe idea of exchanging one thing for another developed into the figurative idea of putting two things side by side and comparing them.\n\n〜、それにひきかえ　〜 pattern is often used.\n\nCompare:\n・〜にひきかえ In contrast to ~ ( emphasizes a noticeable difference/opposition )\n・〜とは対照的に In contrast to ~ ( explicitly emphasizes a strong contrast )\n・〜に対して In contrast to / whereas ( can simply compare two sides and is more neutral )\n・〜一方で While / on the other hand ( two contrasting aspects or situations coexist )",
     level: 'N1',
+    category: '目的・禁止・手段・対比・強制',
   },
   {
     id: '242',
@@ -1855,6 +1861,7 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['といったらない'],
     explanation: "extremely ~・unbelievably ~・there are no words to describe how ~ [ とても〜だ！（言葉で言えないほど！強く言いたいとき） ]\n\nUsed to strongly emphasize the degree of a feeling, quality, or situation. It expresses that something is so extreme that it is difficult to put into words.\n\nIt emphasizes that the degree of something is extreme, often to the point that ordinary words are insufficient to express it.\n\nBoth positive and negative feelings can be expressed\nIt is frequently used with emotions and feelings.\nIt can also describe other extreme qualities: 美しさ・魅力・寒さ・暑さ・忙しさ\n\nThe past form 〜といったらなかった is used when describing an extreme feeling or state that occurred in the past.\n\nその映画はとても怖かった  That movie was very scary.\nその映画の怖さといったらない  That movie was unbelievably scary. / There are no words to describe how scary it was.\nThe second doesn't simply state that something is 'very' something. It adds the feeling: 「本当にものすごく〜で、それを言葉で表すのが難しい！」\n\nComapre:\n・〜といったらない Extremely ~ ( emphasizes an overwhelming degree that is difficult to put into words )\n・〜といったらありはしない Extremely ~ ( even stronger/literary )\n・〜なんてものではない Far beyond what ~ would suggest / much more than ~\n・〜のなんのって Extremely ~ ( very emphatic and conversational )",
     level: 'N1',
+    category: '強調',
   },
   {
     id: '243',
@@ -1862,6 +1869,7 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['極まりない'],
     explanation: "extremely ~・utterly ~・exceedingly ~ [ とても 〜 だ ]\n\nUsed to strongly emphasize that something has an extreme degree of a particular quality or feeling. It is especially common with negative qualities or feelings and has a formal, written tone.\n\nIt can also be used with some nouns expressing a quality: 感謝の念極まりない -> extremely gratefu\n\nThe important idea is: 「とても〜だ」but with a much stronger sense of: 「これ以上ないほど〜だ」\n\n極まる（きわまる） means 'to reach an extreme/limit', So 〜極まりない literally has the idea that a quality is extreme to the utmost degree\n\n〜極まりない is particularly common with negative な-adjectives: 無礼・危険・不愉快・身勝手・残念\n\nIt has a formal, literary, and sometimes critical tone\n\nDon't confuse it with 〜極まる, which also means 'to reach an extreme': 感動極まる → deeply moving / extremely moving\n\nCompare:\n・〜極まりない Extremely ~ ( reaches an extreme degree. Formal and often negative )\n・〜といったらない Extremely ~ / so ~ that it's hard to express in words ( More emotional )\n・〜の極み The ultimate/extreme state of ~ ( often used for strong feelings )\n・〜この上ない Nothing could be more ~ ( the highest possible degree )",
     level: 'N1',
+    category: '強調',
   },
   {
     id: '244',
@@ -1869,6 +1877,7 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['やまない'],
     explanation: "to continually ~・to sincerely ~・to deeply ~ [ ずっと〜する・心から〜する ]\n\nUsed to express a strong, sincere, and continuous feeling or wish toward someone or something. It is often used for emotions, hopes, wishes, gratitude, admiration, or prayers that the speaker feels deeply and continuously.\n\nHowever, 〜てやまない does not simply mean that an action physically continues without stopping. It expresses a strong feeling that continues to exist in the speaker's heart. The basic feeling is: 「その気持ちがずっとなくならない」\n\nt is most commonly used with verbs expressing strong feelings or wishes: 願う・期待する・尊敬する・愛する・心配する・惜しむ\n\nIt is especially common in formal speeches, writing, news, and ceremonial language\n\nThe negative form 〜てやまない does not mean 'doesn't continue to do.' Here, やむ means 'to cease/stop,' so: 願ってやまない literally: does not cease wishing\n\n〜てやみません is a polite form frequently used in formal statements.\n\nComapre:\n・〜てやまない A strong, sincere feeling that continues without fading\n・〜続ける Continue physically doing an action ( neutral )\n・心から〜する Sincerely/from the bottom of one's heart ( emphasizes sincerity )\n・〜てならない Can't help feeling ~ / feel extremely ~ ( expresses an uncontrollable feeling )",
     level: 'N1',
+    category: '強調',
   },
   {
     id: '245',
@@ -1876,6 +1885,7 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['を禁じ得ない'],
     explanation: "cannot help feeling ~・cannot suppress ~・cannot contain one's ~ [ 〜と強く思う！ ]（感情を抑えられないくらい強く感じている）\n\nUsed to express that a strong emotion arises naturally and cannot be suppressed or controlled. It is commonly used when the speaker feels a strong emotional reaction to something.\n\nThe noun is usually a feeling or emotion: 驚きを禁じ得ない・怒りを禁じ得ない・悲しみを禁じ得ない・憤りを禁じ得ない・同情を禁じ得ない・遺憾を禁じ得ない\n\nHowever, 〜を禁じ得ない does not simply mean 「とても〜だ」, It emphasizes that the emotion naturally arises and the speaker cannot prevent themselves from feeling it. The basic idea is: I cannot suppress/prevent this feeling.\n\n〜を禁じ得ない sounds especially formal, serious, and written, and is often used when expressing a strong emotional reaction to an event.\n\n禁じる（きんじる） means 'to prohibit / suppress.'\n得ない（えない） means 'cannot.'\nTherefore: 禁じ得ない = cannot suppress/prevent\n\nIt is particularly common in formal writing, news, editorials, speeches, and official statements.\n\nThe negative form 得ない here does not mean that the emotion doesn't happen. It means the speaker cannot prevent the emotion from happening.\n\nComapre:\n・〜を禁じ得ない Cannot suppress/control the emotion ( cannot help feeling ~ )\n・〜ずにはいられない Cannot help doing/feeling ~ ( strong urge or unavoidable reaction )\n・〜てならない Cannot help feeling ~ ( an uncontrollable feeling )\n・〜を感じる Feel ~ ( neutral, without strong emphasis )",
     level: 'N1',
+    category: '強調',
   },
   {
     id: '246',
@@ -1883,13 +1893,15 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['とは'],
     explanation: "to think that ~!・I can't believe ~!・~, of all things! [ 〜なんて！ ]（意外なことに驚くときに使う）\n\nUsed to express surprise, shock, or disbelief about something unexpected. It is often used when the speaker is surprised that something actually happened or that something is the case.\n\nIt is used when the speaker encounters something far outside what they expected. It can express either positive or negative surprise\n\n〜とは often appears with an expression of reaction afterward: 驚いた・思わなかった・信じられない・すごい・意外だ\nIt can also be used by itself for dramatic emphasis: まさか彼が犯人とは...。To think he was the culprit...\nなんて can often express a similar surprise: 彼が優勝するなんて！ I can't believe he won!\nHowever, とは has a more formal, literary, or dramatic tone than なんて\n\nCompare:\n・〜とは Expresses surprise/disbelief about an unexpected fact\n・〜なんて Something like ~! ( can express surprise, criticism, admiration, etc )\n・〜とは思わなかった I didn't expect/think that ~\n・まさか〜とは Strong surprise: 'I never would have thought that ~!'",
     level: 'N1',
+    category: '強調',
   },
   {
     id: '247',
-    rule: ['Noun'],
+    rule: ['V. る'],
     pattern: ['にたえない'],
     explanation: "cannot bear to ~・cannot stand ~・too ~ to endure [ 〜は我慢できない ]\n\nUsed to say that something is so unpleasant, painful, offensive, or difficult to watch/hear that it cannot be tolerated.\n\nEspecially common with: 見るにたえない → cannot bear to watch・聞くにたえない → cannot bear to hear・読むにたえない → cannot bear to read\n\nThere is also Noun + にたえない, but that is a different usage:\n感謝にたえない I am deeply grateful / I cannot thank you enough.\n喜びにたえない I am filled with joy / Overjoyed\n\nたえる means 'to endure / bear / withstand.' 我慢する\n\nIt is often used in formal writing, speeches, and serious statements.\n〜ていられない is more common in casual speech.\n\nCompare:\n・〜にたえない Cannot bear to ~ ( emphasizes strong negative reaction )\n・〜に耐える Can endure ~ ( neutral, can be positive or negative )\n・〜は我慢できない Cannot stand ~ ( similar meaning, more casual )",
     level: 'N1',
+    category: '否定',
   },
   {
     id: '248',
@@ -1918,6 +1930,7 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['に至っては'],
     explanation: "when it comes to ~・as for ~・in the case of ~ [ 〜の場合は ]（悪いことに使う）\n\nUsed to single out a particular person, thing, or situation and say that, in that case, the situation is especially extreme. It is often used for a particularly bad or surprising case.\n\nThe important idea is: 「〜の場合は」But 〜に至っては is not simply a neutral way to say 'in the case of ~.', It means: 「他のものもそうだが、特に〜の場合は、もっと極端だ」.\nSo the speaker first establishes a general situation and then picks out one particular case as especially extreme.\n\nIt is especially common when moving from a general situation to an extreme example.\nIt is often used for negative or undesirable situations, but it can also be used for surprising or unusually remarkable situations.\nIt should not be understood as simply meaning 「悪い場合は」. The key nuance is singling out an extreme case.\nIt is generally more formal than 〜の場合は\n\nCompare:\n・〜に至っては When it comes to ~ ( particularly extreme or noteworthy case )\n・〜の場合は In the case of ~ ( neutral )\n・〜に関しては Regarding ~ ( simply specifies the topic )\n・〜においては In/with regard to ~ ( formal and broad )",
     level: 'N1',
+    category: '文句・悪口',
   },
   {
     id: '253',
@@ -1925,6 +1938,7 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['ものを'],
     explanation: "although ~・even though ~・if only ~ [ ～のに ]（自分への後悔や相手を非難する気持ち）\n\nUsed to express regret, dissatisfaction, disappointment, or criticism about a situation that could have turned out differently. It often has the feeling of “if only they had done ~, things would have been better” or “although ~, they didn't.”\n\n〜ものを is especially common when the speaker is expressing regret about their own action or blaming/criticizing someone else's action.\n\nIt is often used at the end of a sentence, leaving the rest of the thought unstated\n\nCompared with ordinary のに, it has a stronger feeling of 'this could have been avoided / things should have been different.'\n\nBecause of its formal/literary tone, it is less common in casual everyday conversation.\n\nちゃんと勉強すれば、合格できたものを You could have passed if you had studied properly\nもっと早く言ってくれればよかったものを It would have been better if you had told me earlier...\nSo 〜ものを often contains an unspoken continuation that the speaker expects the listener to understand.\n\nCompare:\n・〜ものを Although ~ / if only ~ ( regret, dissatisfaction, or criticism )\n・〜のに Although ~ / even though ~ ( can be neutral, but can also express regret or dissatisfaction )\n・〜ばよかったのに It would have been better if ~ ( directly expresses regret or criticism )\n・〜たらよかったのに You should have ~ / it would have been better if ~ ( conversational and direct )",
     level: 'N1',
+    category: '文句・悪口',
   },
   {
     id: '254',
@@ -1932,6 +1946,7 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['ではあるまいし', 'じゃあるまいし'],
     explanation: "it's not as if ~・since you're not ~・you're not ~, so... [ 〜ではないんだから、そんなことをする必要はないでしょう ]（〜だったら仕方がないけど...）\n\nUsed to say that because something is not actually the case, there is no reason to behave or react as though it were. It is often used when criticizing or advising someone, with the feeling that “you're not ~, so you shouldn't act like that.”\n\nThe speaker brings up an imaginary or contrasting situation and says that since it isn't actually the case, the person's behavior is unreasonable.\n\nあるまい is the negative form of the old/formal auxiliary まい, expressing 'probably not' or 'must not'\n\nThe expression often has a reproachful or slightly sarcastic tone, so it can sound blunt.\n\n新人ではあるまいし、そんな失敗許されないよ。\n\nCompare:\n・〜ではあるまいし It's not as if ~・since you're not ~ ( criticism or advice based on the fact that ~ is not true )\n・〜ではないのだから Since ~ is not the case ( straightforward explanation )\n・〜わけではないから It's not that ~, so... ( denies a particular interpretation )\n・〜じゃないんだから You're not ~, so... ( casual and direct )",
     level: 'N1',
+    category: '文句・悪口',
   },
   {
     id: '255',
@@ -1939,6 +1954,7 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['ものなら'],
     explanation: "if ~・if you were to ~・should ~ happen [ もし～したら ]（悪い結果になってしまう）\n\nUsed to warn that if a certain action or situation were to occur, it would lead to a serious, undesirable, or uncontrollable result. It strongly emphasizes the negative consequence.\n\nThe important idea is: 「もし〜したら、悪い結果になってしまう」 But it is stronger than ordinary 〜たら or 〜なら.\nThe speaker is imagining:「万が一そんなことをしたら、大変なことになる！」 So it often carries a warning or threat-like feeling.\nThe basic feeling is: If you were to do that, there would be serious consequences.\n\nDespite using the volitional form, it does not necessarily mean “let's ~” or express the speaker's intention.\nIt is usually used when the consequence is negative, serious, or undesirable.\n\nIt is more common in formal or written Japanese, but it can also appear in spoken warnings.\n\nCompare:\n・〜ようものなら If ~・if you were to ~ ( strong warning about a bad result )\n・〜たら If/when ~ ( neutral condition )\n・〜なら If ~ ( condition or assumption )\n・〜としたら If we suppose that ~ ( hypothetical assumption )\n・〜ようなら If it looks like ~・if ~ is the case ( condition based on an observed situation )",
     level: 'N1',
+    category: '仮定',
   },
   {
     id: '256',
@@ -1967,6 +1983,7 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['や否や'],
     explanation: "as soon as ~・the moment ~・immediately after ~ [ 〜したあと、すぐ ]\n\nUsed to say that immediately after one action or event happens, another action or event occurs. It emphasizes that there is virtually no time between the two events.\nThe two events happen immediately one after another, with essentially no interval.\n\nThe second clause normally describes an event that actually happened, rather than a command, request, or intention.\n\nIt is mainly used in formal or written Japanese, especially in news, novels, reports, and formal descriptions.\n\nや否や is read やいなや\n\nCompare:\n・〜や否や As soon as ~・the moment ~ ( immediate succession, formal/written )\n・〜たとたん Just as ~・the moment ~ ( often emphasizes an unexpected or sudden result )\n・〜か〜ないかのうちに Before ~ had even happened / as soon as ~ ( the second event happens before the first has fully finished )\n・〜次第 As soon as ~ ( the second action happens once the first condition is completed )\n・〜てすぐ Immediately after ~ ( casual and straightforward )",
     level: 'N1',
+    category: 'すぐあと・同時',
   },
   {
     id: '260',
@@ -1974,13 +1991,15 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['ところ'],
     explanation: "even though ~・despite the fact that ~・although ~ [ 〜という状況なのに ]（後ろの文は謝罪・感謝・依頼など）\n\nUsed to acknowledge the current situation or circumstances before making a request, apology, thanks, or other statement. It recognizes that the other person is in a certain situation, often one that makes the following request or action inconvenient or difficult.\n\nThe speaker first acknowledges: 「あなたは今〜という状況ですよね」 and then makes a request, apology, thanks, etc.\n\nThis makes the expression particularly useful for polite consideration of another person's circumstances.\n\nThis is different from the basic uses of 〜ところ meaning “about to ~・in the middle of ~・just finished ~.”\n\nCompare:\n・〜ところ Even though ~・despite ~ ( acknowledges someone's current circumstances before a polite statement )\n・〜のに Even though ~・although ~ ( general contrast, can sound more direct )\n・〜にもかかわらず Despite ~・although ~ ( formal and emphasizes the contrast )\n・〜中 While ~・during ~ ( simply describes an ongoing situation )",
     level: 'N1',
+    category: 'すぐあと・同時',
   },
   {
     id: '261',//TODO:  Grammar was badly used, find another vocab to pair with it
     rule: ['V. ない stem'],
-    pattern: ['んぱかり (に・の・だ)'],
+    pattern: ['んばかり (に・の・だ)'],
     explanation: "as if ~・as though ~・almost ~・on the verge of ~ [ 今にも〜しそう ]（実際はそうならないが、それに近い状態になる）\n\nUsed to describe a situation that looks or feels as though something is about to happen, although it does not actually happen. It emphasizes that the situation has reached a state very close to that action or condition. \n\nThe important idea is: 「今にも〜しそう」 but with an important distinction: 「実際には〜しないが、そうなりそうなくらいの状態」\nSo the speaker is describing something that looks extremely close to happening, without saying that it actually happens.\n\nIt is mainly formal or literary, and is much more common in writing than casual conversation.\n\nDon't confuse it with 〜ばかり, which has many completely different meanings.\n\nCompare:\n・〜んばかり As if ~・almost ~・on the verge of ~ ( looks extremely close to happening, but it does not actually happen )\n・〜そうだ Looks like ~・seems about to ~ ( direct appearance-based prediction )\n・〜んばかりに As if ~・almost ~ ( describes the manner or degree of an action )\n・〜かのように As if ~・as though ~ ( compares something to an unreal situation )",
     level: 'N1',
+    category: '立場・状況・様子',
   },
   {
     id: '262',
@@ -1988,13 +2007,15 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['かたわら'],
     explanation: "while ~・alongside ~・while also ~ [ 〜ながら ]（本業があって、別のこともしている）\n\nUsed to say that someone does one activity as their main occupation or regular activity while also doing another activity on the side. The two activities continue over a relatively long period.\n\n〜かたわら specifically suggests that one activity is the person's main occupation or established activity, while they pursue another activity alongside it.\n会社員として働くかたわら、小説を書いている\nThe main activity is: 会社員として働く and the additional activity is: 小説を書く\n\nIt also tends to describe activities that continue over a period of time, rather than two actions happening simultaneously at the exact same moment.\nIt is generally used for long-term or habitual activities, not one-time actions.\nIt is often used when describing someone's career, hobbies, studies, or side activities.\nIt is formal/written and less common in casual everyday conversation.\n\nCompare:\n・〜かたわら While ~・alongside ~・while also ~ ( one is a main activity and another is done alongside it over time )\n・〜ながら While ~・while doing ~ ( two actions happen at the same time or one activity accompanies another )\n・〜つつ While ~・while doing ~ ( formal version of 〜ながら in many cases )\n・〜一方で While ~・on the other hand ~ ( contrasts two aspects or activities rather than necessarily doing them simultaneously )",
     level: 'N1',
+    category: 'すぐあと・同時',
   },
   {
     id: '263',
     rule: ['Noun'],
-    pattern: ['なくして'],
+    pattern: ['なくして（は）'],
     explanation: "without ~・if it were not for ~・without having ~ [ 〜がなかったらできない ]\n\nUsed to say that something cannot happen, be achieved, or exist without a particular condition, person, thing, or action. It emphasizes that the first element is essential or indispensable.\nIt emphasizes that the first element is essential to the result.\nThe expression often has a strong, formal feeling of: X is indispensable for Y\n\nDon't confuse: 〜なくして with: 〜なくしては\n〜なくして can simply mean “without ~”: 努力なくして成功はない Without effort, there is no success\nWith 〜なくしては, the negative consequence is often made more explicit: 努力なくしては成功できない Without effort, you cannot succeed\n\n〜なくして is primarily formal/written Japanese. It is especially common in serious statements, speeches, essays, business writing, and formal arguments.\n\nIt often appears with expressions such as: 〜なくしては成り立たない・〜なくしては不可能だ・〜なくして成功はない・〜なくして語れない\n\nCompare:\n・〜なくして Without ~・if it were not for ~ ( emphasizes that ~ is indispensable )\n・〜なしに Without ~・without doing ~ ( simply describes something being done without ~ )\n・〜なしでは Without ~・without ~, cannot ~ ( emphasizes that ~ is necessary )\n・〜なければ If there is no ~・if ~ does not happen ( ordinary conditional )",
     level: 'N1',
+    category: '仮定',
   },
   {
     id: '264',
@@ -2002,6 +2023,7 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['ことなしに（は）'],
     explanation: "without doing ~・without ~・if ~ were not done, ~ would be impossible [ 〜ないで ]（もし〜がなかったらできない）\n\nUsed to say that something is done without performing another action, or that something cannot be achieved without performing that action. It is often used when the first action is considered necessary or essential.\n\nIt emphasizes that the action in the first part is necessary for the result.\n\n〜ことなしに is much more formal and literary than ordinary 〜ないで\n\nImportant distinction: ことなしに vs ことなしには\n〜ことなしに can simply mean “without doing ~”: 彼は一言も言うことなしに、部屋を出ていった He left the room without saying a word\n〜ことなしには tends to introduce a condition that is necessary for something else: 努力することなしには、成功は望めない Without making an effort, success cannot be expected\nSo は adds the stronger “without this, ~ is impossible” type of nuance.\n\nCompare:\n・〜ことなしに（は） Without doing ~・if ~ were not done, ~ would be impossible ( formal and emphasizes the necessary action )\n・〜ないで Without doing ~・without ~ing ( ordinary and conversational )\n・〜ずに Without doing ~ ( formal, but more common than 〜ことなしに )\n・〜なくして（は） Without ~・if it were not for ~ ( emphasizes that a condition or thing is indispensable )",
     level: 'N1',
+    category: '仮定',
   },
   {
     id: '265',
@@ -2013,16 +2035,18 @@ export const grammarPoints: GrammarExplanation[] = [
   {
     id: '266',
     rule: ['Noun ( の )'],
-    pattern: ['いかん'],
-    explanation: "depending on ~・according to ~・depending on how ~ turns out [ 〜次第では ]（〜によって、どうなるか決まる）\n\nUsed to say that the result or outcome depends on a particular factor or situation.\n\nA very common pattern is: \n・N + いかんで（は）( Depending on ~ )\n・N + いかんによって（は）( Depending on ~ )\n・N + のいかんにかかわらず ( Regardless of ~ )\n・N + のいかんによらず ( Regardless of ~ )\n・N + のいかんを問わず ( Regardless of ~ )\n\n努力いかんで、成功できるかどうかが決まる Whether you succeed depends on your effort\n\nIt means that the outcome is not yet fixed and will be determined by the factor expressed before いかん.\n\nいかん is a very formal expression and is particularly common in official documents, business language, rules, and formal writing. It is generally not used in casual conversation.\n\nWith いかん, the noun is often something that can determine an outcome: 結果・成績・努力・状況・理由・対応・判断\n\nいかん comes from 如何（いかん）, meaning “how / in what way.”\n\nCompare:\n・〜いかん Depending on ~・according to ~ ( formal and emphasizes that the outcome depends on that factor )\n・〜次第では Depending on ~・depending on how ~ turns out ( commonly used for possible outcomes )\n・〜によっては Depending on ~・in some cases depending on ~ ( broad and commonly used )\n・〜によって Depending on ~・according to ~ ( neutral and much more common )",
+    pattern: ['いかん (では )'],
+    explanation: "depending on ~・according to ~・depending on how ~ turns out [ 〜次第では ]（〜によって、どうなるか決まる）\n\nUsed to say that the result or outcome depends on a particular factor or situation.\n\nA very common pattern is: \n・N + いかんで（は）( Depending on ~ )\n・N + いかんによって（は）( Depending on ~ )\n・N + のいかんに関わらず ( Regardless of ~ )\n・N + のいかんによらず ( Regardless of ~ )\n・N + のいかんを問わず ( Regardless of ~ )\n\n努力いかんで、成功できるかどうかが決まる Whether you succeed depends on your effort\n\nIt means that the outcome is not yet fixed and will be determined by the factor expressed before いかん.\n\nいかん is a very formal expression and is particularly common in official documents, business language, rules, and formal writing. It is generally not used in casual conversation.\n\nWith いかん, the noun is often something that can determine an outcome: 結果・成績・努力・状況・理由・対応・判断\n\nいかん comes from 如何（いかん）, meaning “how / in what way.”\n\nCompare:\n・〜いかん Depending on ~・according to ~ ( formal and emphasizes that the outcome depends on that factor )\n・〜次第では Depending on ~・depending on how ~ turns out ( commonly used for possible outcomes )\n・〜によっては Depending on ~・in some cases depending on ~ ( broad and commonly used )\n・〜によって Depending on ~・according to ~ ( neutral and much more common )",
     level: 'N1',
+    category: '関係',
   },
   {
     id: '267',
     rule: ['V. ます stem'],
-    pattern: ['ようによっては'],
-    explanation: "depending on how ~ is done・depending on the way ~ is done・depending on how ~ is handled [ 〜のやり方によって ]\n\nUsed to say that the result can change depending on the way something is done, handled, used, or approached.\n\nThe よう here is the noun 様（よう）, meaning way / manner / method\n\nThe result itself is not necessarily fixed. The way you perform the action affects the result.\n\nA very common pattern is: 使いようによっては depending on how it is used\n\nCompare:\n・〜ようによっては Depending on how ~ is done・depending on the way ~ is done ( the result changes according to the method )\n・〜方によっては Depending on how ~・depending on the way ~ ( focuses on a person's way or method of doing something )\n・〜によっては Depending on ~・in some cases depending on ~ ( broader and not necessarily about a method )\n・〜次第では Depending on ~・depending on how ~ turns out ( the outcome depends on a condition or factor )",
+    pattern: ['ようによって (は)'],
+    explanation: "depending on how ~ is done・depending on the way ~ is done・depending on how ~ is handled [ 〜のやり方によって ] （ 〜次第で変わる ）\n\nUsed to say that the result can change depending on the way something is done, handled, used, or approached.\n\nThe よう here is the noun 様（よう）, meaning way / manner / method\n\nThe result itself is not necessarily fixed. The way you perform the action affects the result.\n\nA very common pattern is: 使いようによっては depending on how it is used\n\nCompare:\n・〜ようによっては Depending on how ~ is done・depending on the way ~ is done ( the result changes according to the method )\n・〜方によっては Depending on how ~・depending on the way ~ ( focuses on a person's way or method of doing something )\n・〜によっては Depending on ~・in some cases depending on ~ ( broader and not necessarily about a method )\n・〜次第では Depending on ~・depending on how ~ turns out ( the outcome depends on a condition or factor )",
     level: 'N1',
+    category: '関係',
   },
   {
     id: '268',
@@ -2030,6 +2054,7 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['をよそに'],
     explanation: "despite ~・regardless of ~・without paying attention to ~ [ 〜を気にしないで ]\n\nUsed when someone does something without being affected or concerned by another person's feelings, reactions, expectations, or a surrounding situation.\n\nThere are usually two sides:\n1 - Someone has a feeling, opinion, expectation, concern, etc.\n2 - Another person acts without being influenced by it.\n\n〜をよそに is usually used when the noun represents something coming from other people or the surrounding environment: 心配・反対・批判・期待・非難・忠告・世間の声\n\nIt is often used when the subject's behavior contrasts strongly with what others expect or feel.\n\nIt is more formal/written than 〜を気にせず\n\nIt does not necessarily mean the person consciously thinks “I don't care.” The important point is that their actions proceed without being affected by the other side.\n\nCompare:\n・〜をよそに Despite ~・regardless of ~・without paying attention to ~ ( ignores or is unaffected by another person's feelings, opinions, or expectations )\n・〜を無視して Ignoring ~・while ignoring ~ ( directly says that something is ignored )\n・〜を気にせず Without worrying about ~・without caring about ~ ( common and conversational )\n・〜にもかかわらず Despite ~・although ~ ( general contrast, without necessarily implying that someone ignored something )",
     level: 'N1',
+    category: '関係',
   },
   {
     id: '269',
@@ -2037,6 +2062,7 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['をものともせず ( に )'],
     explanation: "despite ~・in spite of ~・without being deterred by ~ [ 〜を気にしないで ]（難しいことがあっても負けないで何かをする）\n\nUsed when someone continues to do something bravely despite difficulties, obstacles, danger, criticism, or other unfavorable conditions. It emphasizes that the person does not let the difficulty stop them.\n\nThe expression portrays the subject as strong, brave, determined, or admirable.\nSo unlike simply 〜を気にせず, it often praises the person's courage or determination.\n\nもの here means something like “thing”, and ものともせず has the established sense of “without regarding something as a serious obstacle.”\n\nThe following action is generally something positive, active, or admirable: 努力する・挑戦する・立ち向かう・続ける・成し遂げる\n\n〜をものともせず vs 〜をよそに: These can both be translated as “despite ~”, but the focus is different.\n周囲の反対をよそに、彼は計画を進めた He proceeded with the plan despite opposition from those around him. ( emphasizes that he was not affected by other people's opposition )\n困難をものともせず、彼は計画を進めた He proceeded with the plan despite the difficulties. ( emphasizes that he overcame obstacles with determination )\nA useful way to remember it: 〜をよそに → “I don't care what others think.” 〜をものともせず → “I won't let this difficulty stop me.”\n\nIt is mainly formal/written and is common in news articles, biographies, speeches, and descriptions of impressive achievements.\n\nCompare:\n・〜をものともせず Despite ~・in spite of ~・without being deterred by ~ ( overcomes difficulties with courage or determination )\n・〜をよそに Despite ~・regardless of ~ ( acts without being affected by others' feelings, opinions, or expectations )\n・〜を気にせず Without worrying about ~・without caring about ~ ( simply doesn't worry about or pay attention to something )\n・〜にもかかわらず Despite ~・although ~ ( general contrast, without necessarily implying courage or determination )",
     level: 'N1',
+    category: '関係',
   },
   {
     id: '270',
@@ -2044,6 +2070,7 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['までもない', 'までもなく'],
     explanation: "there is no need to ~・needless to ~・without having to ~ [ 〜する必要がない ]（わかっていること、大したことではない）\n\nUsed to say that something does not need to be done because the result or fact is already obvious, well known, or easily understood.\n\n言うまでもなく、彼は優秀なエンジニアだ Needless to say, he is an excellent engineer.\n\nSo the thing that would normally be done is considered unnecessary because the conclusion is already obvious.\n\nIt does not necessarily mean the matter is unimportant. The key point is that doing the action is unnecessary because the answer or fact is already clear.\n\nIt is formal, but 言うまでもなく / 言うまでもない are common enough that you will encounter them frequently.\n\nCompare:\n・〜までもなく There is no need to ~・needless to ~ ( ~ is unnecessary because the fact is already obvious or understood )\n・〜必要はない There is no need to ~・you don't need to ~ ( general statement of lack of necessity )\n・〜なくてもいい You don't have to ~・it's okay not to ~ ( casual and practical )\n・〜ずとも Even without ~・without having to ~ ( formal/literary, often emphasizes that something can happen without ~ )",
     level: 'N1',
+    category: '否定',
   },
   {
     id: '271',
@@ -2051,6 +2078,7 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['までも'],
     explanation: "even if not ~・although it may not reach ~・even if it doesn't go as far as ~ [ 〜まではいかなくても ]\n\nUsed when something does not reach the degree, level, amount, or condition expressed by the first part, but something similar or a lesser degree is still true.\n\nThe speaker acknowledges that the higher or more extreme level may not be reached, but says that a lesser level is still possible or sufficient.\n\n完璧ではなくても、十分使える Even if it's not perfect, it's usable enough ( simply says perfection isn't necessary )\n完璧ではないまでも、十分使える Although it may not be perfect, it's usable enough. ( acknowledges that it falls short of perfection, while emphasizing that it still reaches a useful level )\n\n〜ないまでも is often followed by a statement showing that something less than the first condition is still true or desirable.\nThe first part can express not only an action but also a degree, amount, frequency, or standard.\n\nIt is usually formal/written, although it is not particularly rare.\n\nCompare:\n・〜ないまでも Even if not ~・although it may not reach ~ ( a lesser degree is still possible or true )\n・〜まではいかなくても Even if it doesn't go as far as ~ ( more explicit and conversational )\n・〜とはいかないまでも Even if it cannot quite be said to be ~ ( formal, often about meeting a standard )\n・〜なくても Even if not ~・even without ~ ( general, without the “lesser degree” nuance )",
     level: 'N1',
+    category: '否定',
   },
   {
     id: '272',
@@ -2070,6 +2098,7 @@ export const grammarPoints: GrammarExplanation[] = [
     },
     explanation: "in one’s own way・in a way appropriate to ~・according to one’s own level or position [ 〜の立場やレベルに合っている ]\n\nUsed to say that someone does something in a way that is appropriate or natural for their own circumstances, ability, position, or level.\n\nThe speaker is not necessarily saying that the result is objectively good or impressive. Instead, they acknowledge that the person did something according to their own ability or circumstances.\n\n〜なりに modifies the way an action is done, while 〜なりの modifies a noun.\n\n〜なりに vs 〜らしく This distinction is useful:\n子供なりに考えている The child is thinking according to a child's level. ( considering the child's limited experience or ability )\n子供らしく遊んでいる The child is playing like a child. ( behaving in a way characteristic of children )\n〜なりに → appropriate to that person's level or circumstances\n〜らしく → characteristic of that person or thing\n\n〜なりに does not necessarily mean the person is doing something badly. It can be positive\n\nIt often appears with: 自分なりに・私なりに・彼なりに・それなりに\n\n〜なりに is generally neutral in formality and can be used in both conversation and writing.\n\nCompare:\n・〜なりに In one’s own way・according to one’s level ( appropriate to that person's position, ability, or circumstances )\n・〜らしく In a way typical of ~・like ~ ( emphasizes characteristics expected of that person or thing )\n・〜に応じて According to ~・depending on ~ ( formal and emphasizes adjustment to circumstances or conditions )\n・〜なりの One's own ~・a ~ appropriate to one's level ( modifies a noun instead of an action )",
     level: 'N1',
+    category: '立場・状況・様子',
   },
   {
     id: '274',
@@ -2077,13 +2106,15 @@ export const grammarPoints: GrammarExplanation[] = [
     pattern: ['ともなると'],
     explanation: "when it comes to ~・once one reaches ~・when ~ becomes the case [ 〜という立場・状況なら、当然こうなる ]\n\nUsed when reaching a particular position, level, age, stage, or situation naturally leads to a different or expected behavior, responsibility, or circumstance.\n\nIt presents the first part as a particular level, position, or circumstance, and then describes what is naturally expected or characteristic at that point.\n\n〜ともなると vs 〜となると These are especially easy to confuse\n社会人になると、責任が増える When you become a working adult, your responsibilities increase. ( neutral statement )\n社会人となると、責任が増える When it comes to becoming a working adult, responsibilities increase. ( focuses on the situation and its consequences )\n社会人ともなると、責任が増える Once you reach the position of a working adult, your responsibilities naturally increase. ( emphasizes that reaching that position brings an expected consequence )\n\nThe second clause often describes: an expected behavior・a new responsibility・a characteristic change・something that becomes possible at that level\nIt is commonly used with age, position, status, ability, experience, and stages.\n\nIt is more formal/written than ordinary 〜になると, but it is also used in conversation.\n\n〜ともなれば is very close in meaning and is often interchangeable, although ともなれば can sound slightly more like “once it gets to that point.”\n\nCompare:\n・〜ともなると When it comes to ~・once one reaches ~ ( a particular position or level naturally brings an expected change )\n・〜となると If it comes to ~・when it comes to ~ ( focuses on the consequences of a particular situation )\n・〜ともなれば When it comes to ~・once it becomes ~ ( similar to 〜ともなると, often emphasizes what naturally follows )\n・〜になると When ~ becomes ~・once ~ ( ordinary and neutral )",
     level: 'N1',
+    category: '立場・状況・様子',
   },
   {
     id: '275',
     rule: ['V. ない Stem'],
     pattern: ['（さ）せていただく'],
-    explanation: "I will ~・allow me to ~・I would like to ~ ( polite and humble, showing gratitude or consideration toward the other person ) [ ～します ] [ 相手の許可・配慮を受けて、私が〜する ]（相手への感謝・謝罪の気持ち）\n\nUsed when the speaker does something with the other person's permission, approval, or under their consideration. It is a humble expression that presents the action as something the speaker has been allowed to do.\n\n本日は私から説明させていただきます I will explain today. ( humble and respectful toward the listeners )\n\n〜させていただく vs 〜いたす This distinction is important.\n私が説明いたします I will explain. ( humble and formal )\n私が説明させていただきます I will explain. ( humble, with the feeling that I am doing so with your permission/consideration )\nSo 〜させていただく should not automatically replace 〜します or 〜いたします.\nIt is most appropriate when there is some relationship of permission, opportunity, or consideration.\n\n** Common overuse: Japanese speakers sometimes use 〜させていただく very broadly in business Japanese, even when explicit permission is not particularly relevant.\n\n今回は辞退させていただきます the expression sounds considerate and soft because the speaker frames the decision respectfully toward the other party.\n\nCompare:\n・〜します I will ~・I do ~ ( neutral polite )\n・〜（さ）せていただきます I will ~・allow me to ~ ( humble, showing gratitude or consideration for being allowed to act )\n・〜（さ）せてもらいます I'll ~・I'll be allowed to ~ ( casual, explicitly acknowledges receiving permission )\n・〜いたします I will ~・I do ~ ( humble and formal, without necessarily implying permission )",
+    explanation: "I will ~・allow me to ~・I would like to ~ ( polite and humble, showing gratitude or consideration toward the other person ) [ ～します ] [ 相手の許可・配慮を受けて、私が〜する ]（相手への感謝・謝罪の気持ちを表す）\n\nUsed when the speaker does something with the other person's permission, approval, or under their consideration. It is a humble expression that presents the action as something the speaker has been allowed to do.\n\n本日は私から説明させていただきます I will explain today. ( humble and respectful toward the listeners )\n\n〜させていただく vs 〜いたす This distinction is important.\n私が説明いたします I will explain. ( humble and formal )\n私が説明させていただきます I will explain. ( humble, with the feeling that I am doing so with your permission/consideration )\nSo 〜させていただく should not automatically replace 〜します or 〜いたします.\nIt is most appropriate when there is some relationship of permission, opportunity, or consideration.\n\n** Common overuse: Japanese speakers sometimes use 〜させていただく very broadly in business Japanese, even when explicit permission is not particularly relevant.\n\n今回は辞退させていただきます the expression sounds considerate and soft because the speaker frames the decision respectfully toward the other party.\n\nCompare:\n・〜します I will ~・I do ~ ( neutral polite )\n・〜（さ）せていただきます I will ~・allow me to ~ ( humble, showing gratitude or consideration for being allowed to act )\n・〜（さ）せてもらいます I'll ~・I'll be allowed to ~ ( casual, explicitly acknowledges receiving permission )\n・〜いたします I will ~・I do ~ ( humble and formal, without necessarily implying permission )",
     level: 'N1',
+    category: '敬語',
   },
   {
     id: '276',
