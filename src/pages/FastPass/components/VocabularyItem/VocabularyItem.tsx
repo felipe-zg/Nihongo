@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Box, Divider, HStack, Pressable, Text, VStack } from "native-base";
+import { Box, Divider, HStack, Pressable, Stack, Text, VStack } from "native-base";
 import { Word } from "../Word/Word";
 import { ExamplePhrase, Modal } from "../../../../components";
 import { GrammarExplanation, grammarPoints } from "../../../../consts/JLPT/N2/gammar-points.const";
@@ -139,14 +139,14 @@ export const VocabularyItem: React.FC<{ word: TangoWord }> = ({ word }) => {
       <Modal isOpen={isOpen} onClose={() => setShowExtraVocabulary(false)} size="lg" position={"fixed"} top={0} left={0} w={"100vw"} h={"100vh"} justifyContent={"center"} alignItems={"center"}>
         {extraVocabulary?.map((vocab, index) => (
           <>
-            <HStack key={index} space={4} alignItems={"center"}>
+            <Stack key={index} space={{ base: 0, lg: 4 }} alignItems={{ base: "flex-start", lg: "center" }} direction={{ base: "column", lg: "row" }} >
               <Box flex={1}>
                 <Word ruby={vocab.wordRuby} showFurigana fontSize="md" color="orange.500" />
               </Box>
-              <Text flex={9} fontFamily="Klee One" color={"orange.500"}>
+              <Text flex={9} fontFamily="Klee One" color={{ base: "white", lg: "orange.500" }}>
                 {vocab.meaning}
               </Text>
-            </HStack>
+            </Stack>
             <Divider mt={1} mb={2} thickness={0.1} bg="gray.600"  />
           </>
         ))}

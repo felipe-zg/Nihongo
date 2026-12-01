@@ -59,41 +59,43 @@ const FastPass: React.FC<Props> = ({
             探す
           </Button>
         </HStack>
-        <HStack px={4} space={4}>
-          <Select w="100px" color={"white"} selectedValue={String(startId)} onValueChange={(itemValue) => onStartIdChange(Number(itemValue))}>
-            <Select.Item label="-- Select a start index --" value="" />
-            {availableIds.map((key) => (
-              <Select.Item key={key} label={String(key)} value={String(key)} />
-            ))}
-          </Select>
-          <Select w="100px" color={"white"} selectedValue={String(endId)} onValueChange={(itemValue) => onEndIdChange(Number(itemValue))}>
-            <Select.Item label="-- Select an end index --" value="" />
-            {availableIds.map((key) => (
-              <Select.Item key={key} label={String(key)} value={String(key)} />
-            ))}
-          </Select>
-          <Button
-            variant={randomWords ? "solid" : "outline"}
-            colorScheme="orange"
-            size="xs"
-            ml={2}
-            onPress={onRandomWordsChange}
-          >
-            ランダム
-          </Button>
-          <Button
-            variant={importantOnly ? "solid" : "outline"}
-            colorScheme="yellow"
-            size="xs"
-            ml={2}
-            onPress={onImportantOnlyChange}
-          >
-            重要だけ
-          </Button>
-          <Button onPress={openPrintPage} colorScheme="blue" size={"xs"} variant={"outline"}>
-            印刷する
-          </Button>
-        </HStack>
+          <HStack px={4} space={4} alignItems={"center"} justifyContent={"center"}>
+            <Select w="100px" color={"white"} selectedValue={String(startId)} onValueChange={(itemValue) => onStartIdChange(Number(itemValue))}>
+              <Select.Item label="-- Select a start index --" value="" />
+              {availableIds.map((key) => (
+                <Select.Item key={key} label={String(key)} value={String(key)} />
+              ))}
+            </Select>
+            <Select w="100px" color={"white"} selectedValue={String(endId)} onValueChange={(itemValue) => onEndIdChange(Number(itemValue))}>
+              <Select.Item label="-- Select an end index --" value="" />
+              {availableIds.map((key) => (
+                <Select.Item key={key} label={String(key)} value={String(key)} />
+              ))}
+            </Select>
+          </HStack>
+          <HStack px={4} space={4} alignItems={"center"} justifyContent={"center"}>
+            <Button
+              variant={randomWords ? "solid" : "outline"}
+              colorScheme="orange"
+              size="xs"
+              ml={2}
+              onPress={onRandomWordsChange}
+            >
+              ランダム
+            </Button>
+            <Button
+              variant={importantOnly ? "solid" : "outline"}
+              colorScheme="yellow"
+              size="xs"
+              ml={2}
+              onPress={onImportantOnlyChange}
+            >
+              重要だけ
+            </Button>
+            <Button onPress={openPrintPage} colorScheme="blue" size={"xs"} variant={"outline"}>
+              印刷する
+            </Button>
+          </HStack>
       </Stack>
       {importantOnly && <Text mb={4} color={"yellow.400"}>{numberOfImportantWords} words</Text>}
       
