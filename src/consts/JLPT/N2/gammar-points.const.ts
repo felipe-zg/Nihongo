@@ -2773,7 +2773,7 @@ export const grammarPoints: GrammarExplanation[] = [
     id: '352',
     rule: ['その節は（そのせつは）'],
     pattern: ['expression of gratitude・apology'],
-    explanation: "on that occasion・at that time・when that happened [ あのときは ]（未来のことには使えない、後ろには感謝や謝罪を表す文がつく）\nRefers to a past occasion, often when expressing gratitude or apology\n\nA formal expression referring to a particular occasion in the past. It is frequently used when looking back on a previous interaction, especially when thanking someone or apologizing for something.\n\n・あのときは: A general expression referring to a particular time in the past.\n・その節は: A more formal expression, often used when referring back to a previous interaction or occasion.\n\nThe expression of gratitude or apology after その節は it is not an absolute grammatical requirement. Other comments about that past occasion are possible too.\n\n・その節は: Refers to a past occasion, often when expressing gratitude or apologizing.\n・その際は: Refers to an occasion or opportunity and can be used for both past and future situations.\n\nその節は is more common in formal conversations, business emails, and letters than in casual daily conversation.\nIt often appears when contacting someone again after a previous interaction.\nIt generally refers to the past, not a future occasion.\n\non't confuse その節（そのせつ） with その説（そのせつ）, meaning that theory or opinion.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    explanation: "on that occasion・at that time・when that happened [ あのときは ]（未来のことには使えない、後ろには感謝や謝罪を表す文がつく）\nRefers to a past occasion, often when expressing gratitude or apology\n\nA formal expression referring to a particular occasion in the past. It is frequently used when looking back on a previous interaction, especially when thanking someone or apologizing for something.\n\n・あのときは: A general expression referring to a particular time in the past.\n・その節は: A more formal expression, often used when referring back to a previous interaction or occasion.\n\nThe expression of gratitude or apology after その節は it is not an absolute grammatical requirement. Other comments about that past occasion are possible too.\n\n・その節は: Refers to a past occasion, often when expressing gratitude or apologizing.\n・その際は: Refers to an occasion or opportunity and can be used for both past and future situations.\n\nその節は is more common in formal conversations, business emails, and letters than in casual daily conversation.\nIt often appears when contacting someone again after a previous interaction.\nIt generally refers to the past, not a future occasion.\n\non't confuse その節（そのせつ） with その説（そのせつ）, meaning that theory or opinion.",
     level: 'N1',
     category: '敬語',
   },
@@ -2788,3 +2788,106 @@ export const grammarPoints: GrammarExplanation[] = [
 
 
 // 30. 見なす × なりに（273） REDO PHRASE
+
+const wordsVocab = [
+  {
+        "word": "説得",
+        "meaning": "Persuasion・Convincing・To persuade・To convince"
+    },
+    {
+        "word": "説得力",
+        "meaning": "Persuasive power・Influence・Ability to convince・Power of persuasion"
+    },
+    {
+        "word": "仮説",
+        "meaning": "Hypothesis"
+    },
+    {
+        "word": "演説",
+        "meaning": "Speech・Oration・Address・Public speaking"
+    },
+    {
+        "word": "解説",
+        "meaning": "Explanation・Interpretation・Commentary"
+    },
+    {
+        "word": "解説者",
+        "meaning": "Commentator・Interpreter・Explanator"
+    },
+    {
+        "word": "大臣",
+        "meaning": "Minister・Secretary of state"
+    },
+    {
+        "word": "大気",
+        "meaning": "Air・Atmosphere・Spirit・Mood"
+    },
+    {
+        "word": "大いに",
+        "meaning": "Greatly・Very much・Extremely"
+    },
+    {
+        "word": "大して〜ない",
+        "meaning": "Not very much・Not particularly"
+    },
+    {
+        "word": "盛大な",
+        "meaning": "Magnificent・Splendid・Grand・Lavish"
+    },
+    {
+        "word": "巨大な",
+        "meaning": "Huge・Enormous・Gigantic"
+    },
+    {
+        "word": "壮大な",
+        "meaning": "Mighty・Epic・Grand"
+    },
+    {
+        "word": "ばく大な",
+        "meaning": "Tremendous・Enormous・Colossal"
+    },
+    {
+        "word": "体制",
+        "meaning": "System"
+    },
+    {
+        "word": "体質",
+        "meaning": "Physical constitution・Body type/nature"
+    },
+    {
+        "word": "体格",
+        "meaning": "Body build・Physique"
+    },
+    {
+        "word": "天体",
+        "meaning": "Celestial body・Astronomical object"
+    },
+    {
+        "word": "肉体",
+        "meaning": "Body・Physical form"
+    },
+    {
+        "word": "身体",
+        "meaning": "Body"
+    },
+    {
+        "word": "身体的な",
+        "meaning": "Physical"
+    },
+    {
+        "word": "立体的な",
+        "meaning": "Three-dimensional"
+    },
+    {
+        "word": "手順",
+        "meaning": "Procedure・Sequence・Order of steps"
+    },
+    {
+        "word": "手際",
+        "meaning": "Dexterity"
+    },
+    {
+        "word": "手腕",
+        "meaning": "Dexterity・Skill"
+    }
+]
