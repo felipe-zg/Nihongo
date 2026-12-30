@@ -15443,4 +15443,2683 @@ export const JLPT_N1_FASTPASS_TANGO: Record<string, TangoEntry> = {
       }
     ],
   },
+  "Unrelated kanji words" : {
+    meaning: "",
+    words: [
+      {
+        id: 1087,
+        wordRuby: "あいにく",
+        meaning: "Unfortunately・Unluckily・Regrettably",
+        info: "An adverb and na-adjective used politely when declining a request or reporting an inconvenient fact, commonly seen in あいにくの雨 (unfortunate rain) and あいにく席を外しております (unfortunately they are away from their desk).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1088,
+        wordRuby: "あくまで",
+        meaning: "Just・Only・Strictly・To the very end・Persistently",
+        info: "An adverb meaning strictly within a certain limit (あくまで予定 just a plan / あくまで個人的な意見 strictly a personal opinion), and can also mean stubbornly persisting to the very end (あくまで戦う to fight to the bitter end).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1089,
+        wordRuby: "欺{あざむ}く",
+        meaning: "To deceive・To delude・To trick・To cheat",
+        info: "A formal transitive godan verb meaning to cleverly mislead or betray someone's trust, often carrying a heavier, more literary tone than 騙す, as in 世間を欺く (to deceive the public) and 目を欺く (to fool the eye).",
+        components: [
+          { kanji: "欺", meaning: "Deceive" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1090,
+        wordRuby: "あたかも",
+        meaning: "As though・As if・Just like",
+        info: "A formal, literary adverb used to liken a situation to something it is not, almost always paired with ～かのように or ～ごとし at the end of the clause, as in あたかも自分のことのように喜ぶ (to rejoice as if it were about oneself).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1091,
+        wordRuby: "侮{あなど}る",
+        meaning: "To underestimate・To look down on・To make light of・To despise",
+        info: "A transitive godan verb meaning to treat an opponent, danger, or task as weaker or easier than it truly is, commonly seen in 敵を侮る (to underestimate the enemy) and 侮れない (cannot be underestimated).",
+        components: [
+          { kanji: "侮", meaning: "Despise" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1092,
+        wordRuby: "あやふやな",
+        meaning: "Vague・Ambiguous・Indefinite・Shaky",
+        info: "A na-adjective describing memories, answers, promises, or plans that are unclear, unreliable, or noncommittal, commonly seen in あやふやな返事 (a vague reply) and 記憶があやふやだ (one's memory is hazy).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1093,
+        wordRuby: "粗{あら}い",
+        meaning: "Rough・Crude・Coarse・Sloppy",
+        info: "An i-adjective describing coarse texture or grain (網目が粗い coarse mesh), as well as sloppy, unrefined work or rough brushwork (作りが粗い poorly made). Distinct from 荒い, which emphasizes wildness or violence.",
+        components: [
+          { kanji: "粗", meaning: "Coarse" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1094,
+        wordRuby: "あらかじめ",
+        meaning: "In advance・Beforehand・Previously",
+        info: "A formal adverb equivalent to 事前に, commonly used in business emails, notices, and instructions, as in あらかじめご了承ください (thank you for your understanding in advance) and あらかじめ予約する (to book in advance).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1095,
+        wordRuby: "ありきたりな",
+        meaning: "Ordinary・Commonplace・Run-of-the-mill・Cliche",
+        info: "A na-adjective describing ideas, stories, expressions, or designs that lack originality because they have been seen or heard many times before, as in ありきたりな言葉 (cliche words) and ありきたりな展開 (a predictable plot).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1096,
+        wordRuby: "ありのまま",
+        meaning: "As it is・As things really are・Unvarnished・True",
+        info: "A noun and adverb describing truth, feelings, or facts exactly as they exist without exaggeration or concealment, commonly seen in ありのままの姿 (one's true self) and ありのままを話す (to tell the plain truth).",
+        components: [
+          { kanji: "ある", meaning: "Exist" },
+          { kanji: "まま", meaning: "As it is" },
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1097,
+        wordRuby: "いかに",
+        meaning: "How・In what way・No matter how",
+        info: "A formal adverb used to ask how something is done or to emphasize degree in clauses like いかに重要か (how important it is) and いかに努力しても (no matter how hard one tries).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1098,
+        wordRuby: "いかにも",
+        meaning: "Obviously・Indeed・Just as expected・Truly・Fittingly",
+        info: "An adverb expressing strong agreement or that something looks completely typical of its kind, as in いかにも彼らしい (just like him) and いかにもおいしそうな料理 (food that looks genuinely delicious).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1099,
+        wordRuby: "憤{いきどお}る",
+        meaning: "To be outraged・To be indignant・To feel resentful",
+        info: "An intransitive godan verb expressing deep, righteous anger over injustice, rudeness, or betrayal, as in 不正に憤る (to feel indignant at injustice).",
+        components: [
+          { kanji: "憤", meaning: "Anger" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1100,
+        wordRuby: "いきなり",
+        meaning: "Suddenly・Abruptly・All at once・Without warning",
+        info: "A colloquial adverb describing an action or event that happens out of nowhere without preparation, as in いきなり質問する (to ask a question out of the blue).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1101,
+        wordRuby: "至{いた}る",
+        meaning: "To arrive at・To reach・To lead to・To result in",
+        info: "A formal intransitive godan verb indicating reaching a destination, conclusion, or extreme state, commonly seen in 結論に至る (to reach a conclusion) and 隅々に至るまで (down to every corner).",
+        components: [
+          { kanji: "至", meaning: "Reach" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1102,
+        wordRuby: "いたわる",
+        meaning: "To care for・To show affection・To be tender toward・To treat gently",
+        info: "A transitive godan verb meaning to treat someone who is tired, sick, elderly, or injured with gentleness and consideration, as in 体をいたわる (to take care of one's body).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1103,
+        wordRuby: "営{いとな}む",
+        meaning: "To live・To run・To operate・To conduct・To lead",
+        info: "A formal transitive godan verb used for running a business, shop, or farm (店を営む), as well as carrying out ceremonies or a life (生活を営む to lead a life).",
+        components: [
+          { kanji: "営", meaning: "Business" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1104,
+        wordRuby: "否{いな}めない",
+        meaning: "Undeniable・Cannot be denied・Hard to dispute",
+        info: "A fixed negative expression used in formal speech and writing to admit an uncomfortable or obvious fact, as in 事実であることは否めない (it cannot be denied that it is a fact).",
+        components: [
+          { kanji: "否む", meaning: "Refuse" },
+          { kanji: "ない", meaning: "Not" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1105,
+        wordRuby: "稲{いね}",
+        meaning: "Rice plant・Rice stalk",
+        info: "Refers to the cultivated rice plant growing in paddies before harvest, distinguished from 米 (hulled/uncooked rice grains) and ご飯 (cooked rice), as in 稲を刈る (to harvest rice).",
+        components: [
+          { kanji: "稲", meaning: "Rice plant" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1106,
+        wordRuby: "戒{いまし}める",
+        meaning: "To discipline・To warn・To admonish・To caution",
+        info: "A transitive ichidan verb meaning to give a serious warning or moral advice to prevent mistakes or misconduct, as in 軽率な行動を戒める (to caution against rash actions).",
+        components: [
+          { kanji: "戒", meaning: "Warn" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1107,
+        wordRuby: "いまひとつ",
+        meaning: "Not quite・Not really・Lacking・Unsatisfactory",
+        info: "An adverb and na-adjective expressing that something falls slightly short of expectations or is missing that final touch, as in いまひとつピンとこない (it doesn't quite click) and 調子がいまひとつだ (not feeling quite at one's best).",
+        components: [
+          { kanji: "いま", meaning: "Now" },
+          { kanji: "ひとつ", meaning: "One" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1108,
+        wordRuby: "いわば",
+        meaning: "So to speak・As it were・In a way",
+        info: "An adverb used to introduce a figurative comparison or metaphor to explain an abstract concept more vividly, as in 彼はいわばチームの心臓だ (he is, so to speak, the heart of the team).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1109,
+        wordRuby: "いわゆる",
+        meaning: "So-called・What is called・As is commonly known",
+        info: "A pre-noun adjectival referring to a term, concept, or phenomenon that is generally labeled a certain way by society, as in いわゆる現代病 (so-called modern-day illnesses).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1110,
+        wordRuby: "うずうず",
+        connector: "する",
+        meaning: "Itching to・Restless・Eagerly impatient",
+        info: "An onomatopoeic adverb and suru-verb describing the restless feeling of being eager to start doing something, as in 早く話したくてうずうずする (itching to tell someone right away).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1111,
+        wordRuby: "うなる",
+        meaning: "To groan・To moan・To roar・To hum with admiration",
+        info: "An intransitive godan verb meaning to let out a low sound from pain or frustration (痛みでうなる), and figuratively to be deeply impressed by something brilliant (思わずうなるほどの名作 a masterpiece that makes you marvel).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1112,
+        wordRuby: "羨{うらや}ましい",
+        meaning: "Envious・Jealous・Enviable",
+        info: "An i-adjective describing the feeling of wishing you had someone else's luck, talent, or circumstances, commonly seen in 羨ましい限りだ (truly enviable) and 彼が羨ましい (I envy him).",
+        components: [
+          { kanji: "羨", meaning: "Envy" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1113,
+        wordRuby: "円{えん}滑{かつ}な",
+        meaning: "Smooth・Harmonious・Frictionless・Well-oiled",
+        info: "A formal na-adjective describing relationships, communication, negotiations, or operations progressing smoothly without conflict or trouble, as in 円滑なコミュニケーション (smooth communication) and 円滑に進める (to carry out smoothly).",
+        components: [
+          { kanji: "円", meaning: "Circle" },
+          { kanji: "滑", meaning: "Slip" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1114,
+        wordRuby: "惜{お}しい",
+        meaning: "Regrettable・Too bad・Close・Too valuable to waste",
+        info: "An i-adjective expressing regret over a missed opportunity or narrow defeat (あと少しで勝てたのに惜しい so close to winning, what a shame), as well as reluctance to waste or part with something precious (捨てるのは惜しい too good to throw away / 時間が惜しい time is too precious to waste).",
+        components: [
+          { kanji: "惜", meaning: "Regret" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1115,
+        wordRuby: "陥{おちい}る",
+        meaning: "To fall into・To lapse into・To be trapped in",
+        info: "A formal intransitive godan verb meaning to fall into a negative or undesirable state such as confusion, debt, a slump, or a trap, as in パニックに陥る (to fall into a panic) and スランプに陥る (to fall into a slump).",
+        components: [
+          { kanji: "陥", meaning: "Collapse" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1116,
+        wordRuby: "おどおど",
+        meaning: "Timidly・Nervously・Cowering・Frightenedly",
+        connector: "する",
+        info: "An onomatopoeic adverb and suru-verb describing someone acting shy, fearful, or unsure of themselves around others, as in おどおどしながら話す (to speak timidly).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1117,
+        wordRuby: "おろそかな",
+        meaning: "Neglectful・Remiss・Sloppy・Careless",
+        info: "A na-adjective describing failing to give proper attention, care, or effort to something important, commonly seen in 勉強をおろそかにする (to neglect one's studies) and 健康管理をおろそかにする (to neglect one's health).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1118,
+        wordRuby: "省{かえり}みる",
+        meaning: "To reflect upon・To look back on・To examine oneself",
+        info: "A formal transitive ichidan verb meaning to objectively review one's past actions, mistakes, or behavior for self-improvement, as in 過去の行いを省みる (to reflect on one's past deeds) and 我が身を省みる (to examine oneself).",
+        components: [
+          { kanji: "省", meaning: "Reflect" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1119,
+        wordRuby: "掲{かか}げる",
+        meaning: "To put up・To hold up as a goal・To display",
+        info: "A transitive ichidan verb meaning to raise or display a flag, sign, or banner (旗を掲げる), and figuratively to set forth a slogan, ideal, or target (高い目標を掲げる to set a high goal).",
+        components: [
+          { kanji: "掲", meaning: "Display" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1120,
+        wordRuby: "かくして",
+        meaning: "Thus・In this way・And so",
+        info: "A formal, literary conjunction used to introduce the result or next development following previously described events, commonly seen in narratives and essays, as in かくして計画は成功した (thus the plan succeeded).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1121,
+        wordRuby: "かさむ",
+        meaning: "To mount up・To pile up・To increase・To become bulky",
+        info: "An intransitive godan verb describing expenses, debts, work, or luggage growing larger and heavier over time, commonly seen in 出費がかさむ (expenses mount up) and 荷物がかさむ (luggage becomes bulky).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1122,
+        wordRuby: "化{か}石{せき}",
+        meaning: "Fossil・Petrified remains",
+        info: "Refers to the preserved remains or traces of ancient organisms turned to stone, and figuratively to outdated ideas or equipment, as in 恐竜の化石 (dinosaur fossil) and 化石燃料 (fossil fuel).",
+        components: [
+          { kanji: "化", meaning: "Transform" },
+          { kanji: "石", meaning: "Stone" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1123,
+        wordRuby: "かたくなな",
+        meaning: "Stubborn・Obstinate・Unyielding・Rigid",
+        info: "A na-adjective describing someone who refuses to change their attitude, opinion, or stance even when persuaded or presented with facts, as in かたくなに拒む (to stubbornly refuse) and かたくなな態度 (an unyielding attitude).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1124,
+        wordRuby: "堅{かた}苦{くる}しい",
+        meaning: "Stiff・Overly formal",
+        info: "An i-adjective describing an atmosphere, speech, writing style, or person that feels overly formal, strict, and hard to relax around, as in 堅苦しい挨拶 (a stiff greeting) and 堅苦しい雰囲気 (a rigid atmosphere).",
+        components: [
+          { kanji: "堅い", meaning: "Hard" },
+          { kanji: "苦しい", meaning: "Painful" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1125,
+        wordRuby: "かて",
+        meaning: "Stepping stone・Sustenance・Food for thought・Fuel",
+        info: "Literally means food or provisions, and is widely used figuratively for experiences, hardships, or memories that nourish personal growth and motivate future effort, as in 将来のかてにする (to make it a stepping stone for the future).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1126,
+        wordRuby: "かなう",
+        meaning: "To be a match for・To rival・To come true・To be fulfilled",
+        info: "An intransitive godan verb meaning to measure up to or compete with someone (彼にはかなわない I am no match for him), and when written with 叶う, to be fulfilled or granted (夢がかなう a dream comes true).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1127,
+        wordRuby: "金{かな}づち",
+        meaning: "Hammer・Poor swimmer",
+        info: "Refers literally to a metal hammer (金づちで釘を打つ to drive a nail with a hammer), and idiomatically to someone who cannot swim at all and sinks like a hammer, as in 私は金づちだ (I can't swim a stroke).",
+        components: [
+          { kanji: "金", meaning: "Metal" },
+          { kanji: "づち", meaning: "Hammer" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1128,
+        wordRuby: "かねがね",
+        meaning: "For a long time・All along・Previously",
+        info: "A formal adverb often used in polite or business speech to express that one has heard about, admired, or wished something for quite some time, as in かねがねお噂は伺っております (I have long heard good things about you).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1129,
+        wordRuby: "かばう",
+        meaning: "To cover for・To defend・To protect・To shield",
+        info: "A transitive godan verb meaning to shield someone from blame, criticism, or physical harm, or to favor an injured body part, as in 友達をかばう (to defend a friend) and 痛い足をかばう (to favor a sore leg).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1130,
+        wordRuby: "貨{か}幣{へい}",
+        meaning: "Currency・Coinage・Money",
+        info: "A formal noun referring to currency in general, especially metal coins or a nation's monetary system, commonly seen in 貨幣価値 (value of currency) and 貨幣制度 (monetary system).",
+        components: [
+          { kanji: "貨", meaning: "Currency" },
+          { kanji: "幣", meaning: "Currency" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1131,
+        wordRuby: "絡{から}む",
+        meaning: "To get entangled・To be involved with・To pick a fight",
+        info: "An intransitive godan verb meaning to wrap around or tangle (糸が絡む), to be closely connected to a situation (利害が絡む), or colloquially to pester or pick a fight with someone (酔っぱらいに絡まれる).",
+        components: [
+          { kanji: "絡", meaning: "Tangle" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1132,
+        wordRuby: "関{かん}係{けい}性{せい}",
+        meaning: "Relationship・Connection・Correlation",
+        info: "A formal noun referring to the nature, quality, or interrelation between people, concepts, or variables, as in 二人の関係性 (the dynamic between the two) and 因果関係性 (causal relationship).",
+        components: [
+          { kanji: "関係", meaning: "Relationship" },
+          { kanji: "性", meaning: "Nature" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1133,
+        wordRuby: "歓{かん}声{せい}",
+        meaning: "Cheer・Shout of joy・Exultation",
+        info: "Refers to loud cheers or cries of delight erupted by a crowd at a concert, sports game, or celebration, commonly seen in 歓声が上がる (cheers erupt) and 歓声を浴びる (to be showered with cheers).",
+        components: [
+          { kanji: "歓", meaning: "Delight" },
+          { kanji: "声", meaning: "Voice" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1134,
+        wordRuby: "館{かん}長{ちょう}",
+        meaning: "Director・Head・Chief of a facility",
+        info: "Refers to the top administrator or director of a public or cultural building such as a museum, library, aquarium, or inn, as in 図書館長 (library director) and 美術館長 (museum director).",
+        components: [
+          { kanji: "館", meaning: "Building" },
+          { kanji: "長", meaning: "Head" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1135,
+        wordRuby: "木{き}々{ぎ}",
+        meaning: "Trees・Many trees",
+        info: "The reduplicated plural form of 木 emphasizing a dense or scenic collection of trees, as in 木々が色づく (the trees turn autumn colors) and 森の木々 (the trees of the forest).",
+        components: [
+          { kanji: "木", meaning: "Tree" },
+          { kanji: "々", meaning: "Iteration mark" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1136,
+        wordRuby: "ぎくしゃく",
+        meaning: "Awkward・Strained・Jerky・Uneasy",
+        connector: "する",
+        info: "An onomatopoeic adverb and suru-verb describing an awkward, tense, or strained interpersonal relationship, or jerky physical movement, as in 人間関係がぎくしゃくする (relationships become strained).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1137,
+        wordRuby: "喜{き}劇{げき}",
+        meaning: "Comedy・Comic play",
+        info: "Refers to a humorous theatrical play, film, or funny real-life situation, directly contrasted with 悲劇 (tragedy), as in 喜劇役者 (comic actor) and 喜劇映画 (comedy film).",
+        components: [
+          { kanji: "喜", meaning: "Joy" },
+          { kanji: "劇", meaning: "Drama" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1138,
+        wordRuby: "ぎこちない",
+        meaning: "Awkward・Stiff・Clumsy・Unnatural",
+        info: "An i-adjective describing speech, smiles, movements, or interactions that feel stiff, unnatural, or lacking ease, commonly seen in ぎこちない笑顔 (a stiff smile) and 動きがぎこちない (movements are awkward).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1139,
+        wordRuby: "兆{きざ}し",
+        meaning: "Sign・Omen・Indication・Symptom",
+        info: "A formal noun referring to an early hint or foreshadowing of an upcoming change, trend, or event, commonly seen in 回復の兆し (signs of recovery) and 好転の兆し (signs of improvement).",
+        components: [
+          { kanji: "兆", meaning: "Sign" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1140,
+        wordRuby: "犠{ぎ}牲{せい}",
+        meaning: "Sacrifice・Victim・Casualty",
+        info: "A formal noun referring to giving up something valuable for a greater cause or suffering loss due to an accident or conflict, as in 犠牲を払う (to make a sacrifice) and 犠牲者 (victim/casualty).",
+        components: [
+          { kanji: "犠", meaning: "Sacrifice" },
+          { kanji: "牲", meaning: "Offering" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1141,
+        wordRuby: "きっかり",
+        meaning: "Exactly・Precisely・Sharp",
+        info: "An adverb indicating an exact time, duration, or numerical amount with zero excess or shortage, as in 3時きっかり (3 o'clock sharp) and 1万円きっかり (exactly 10,000 yen).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1142,
+        wordRuby: "きりがない",
+        meaning: "Endless・Never-ending・Have no limit",
+        info: "An expression used when something goes on infinitely without a natural stopping point, often with a nuance of exasperation, as in 言い出したらきりがない (if you start talking about it, there's no end).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1143,
+        wordRuby: "具{ぐ}",
+        meaning: "Ingredient・Filling・Topping",
+        info: "Refers to the solid ingredients or fillings inside a dish such as soup, rice balls, sandwiches, or ramen, as in おにぎりの具 (rice ball filling) and 具だくさんの味噌汁 (miso soup packed with ingredients).",
+        components: [
+          { kanji: "具", meaning: "Supplies" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1144,
+        wordRuby: "くぎ",
+        meaning: "Nail",
+        info: "Refers to a thin metal spike driven into wood or walls to fasten things together (くぎを打つ to hammer a nail), and also appears in the idiom くぎを刺す (to give a strict warning in advance).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1145,
+        wordRuby: "くじける",
+        meaning: "To lose heart・To be discouraged・To give up",
+        info: "An intransitive ichidan verb describing one's spirit, motivation, or determination breaking under hardship or failure, as in 失敗にくじける (to be discouraged by failure) and くじけずに頑張る (to keep trying without losing heart).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1146,
+        wordRuby: "ぐずぐず",
+        meaning: "Hesitating・Slowly・Tardily・Dilly-dallying",
+        connector: "する",
+        info: "An onomatopoeic adverb and suru-verb describing someone stalling, hesitating, or moving sluggishly when they should act promptly, as in ぐずぐずしないで早く行く (stop stalling and go quickly).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1147,
+        wordRuby: "砕{くだ}ける",
+        meaning: "To break into pieces・To shatter・To smash・To become informal・To become friendly",
+        info: "An intransitive ichidan verb meaning to shatter physically (ガラスが砕ける), and figuratively for speech, writing, or a person's manner to become relaxed and casual, as in 砕けた表現 (casual expression).",
+        components: [
+          { kanji: "砕", meaning: "Shatter" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1148,
+        wordRuby: "くだらない",
+        meaning: "Silly・Pointless・Ridiculous・Trivial・Worthless",
+        info: "An i-adjective describing something foolish, meaningless, or a waste of time, commonly seen in くだらない話 (silly talk) and くだらないことでケンカする (to argue over trivial things).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1149,
+        wordRuby: "愚{ぐ}痴{ち}",
+        meaning: "Grumble・Complaint・Whining",
+        info: "Refers to pointless complaints or venting about things that cannot easily be changed, commonly seen in 愚痴をこぼす (to grumble/complain) and 愚痴を聞く (to listen to someone vent).",
+        components: [
+          { kanji: "愚", meaning: "Foolish" },
+          { kanji: "痴", meaning: "Stupid" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1150,
+        wordRuby: "覆{くつがえ}す",
+        meaning: "To overturn・To capsize・To reverse・To refute",
+        info: "A formal transitive godan verb meaning to turn something upside down physically (船を覆す), or figuratively to completely reverse a verdict, theory, or expectation, as in 常識を覆す (to overturn common sense).",
+        components: [
+          { kanji: "覆", meaning: "Cover" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1151,
+        wordRuby: "くっきり",
+        meaning: "Clearly・Distinctly・Sharply・Crisply",
+        info: "An onomatopoeic adverb describing outlines, colors, memories, or images standing out with sharp contrast and clarity, as in 輪郭がくっきり見える (the outline is clearly visible).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1152,
+        wordRuby: "ぐったり",
+        connector: "と",
+        meaning: "Completely exhausted・Limp・Completely worn out",
+        info: "An onomatopoeic adverb and suru-verb describing the state of being drained of energy and physically limp from fatigue, heat, or illness, as in 暑さでぐったりする (to be wiped out by the heat).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1153,
+        wordRuby: "ぐっと",
+        meaning: "Sharply・Dramatically・Deeply・With a gulp・Firmly",
+        info: "An onomatopoeic adverb expressing a sudden, notable change in degree (値段がぐっと下がる prices drop sharply), emotional impact (胸にぐっとくる hits right in the heart), or holding back (ぐっとこらえる).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1154,
+        wordRuby: "くつろぐ",
+        meaning: "To relax・To feel at home・To unwind",
+        info: "An intransitive godan verb meaning to sit back and rest comfortably in a cozy environment without tension, commonly seen in 家でくつろぐ (to relax at home) and どうぞおくつろぎください (please make yourself comfortable).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1155,
+        wordRuby: "悔{く}やむ",
+        meaning: "To regret・To mourn・To lament・To feel remorse",
+        info: "A formal transitive godan verb meaning to feel deep regret over a past mistake or missed opportunity (失敗を悔やむ), as well as to mourn someone's death (死を悔やむ).",
+        components: [
+          { kanji: "悔", meaning: "Regret" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1156,
+        wordRuby: "企{くわだ}てる",
+        meaning: "To plan・To plot・To scheme・To attempt",
+        info: "A formal transitive ichidan verb meaning to devise a plan or scheme, often carrying a secretive or mischievous nuance, as in 脱出を企てる (to plot an escape) and 新事業を企てる (to plan a new venture).",
+        components: [
+          { kanji: "企", meaning: "Plan" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1157,
+        wordRuby: "系{けい}統{とう}",
+        meaning: "System・Lineage・Descent・Group・Strain",
+        info: "A formal noun referring to an organized network, route, or hereditary lineage, commonly seen in 神経系統 (nervous system), バス系統 (bus route), and 似た系統のデザイン (a similar style/line of design).",
+        components: [
+          { kanji: "系", meaning: "Lineage" },
+          { kanji: "統", meaning: "Overall" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1158,
+        wordRuby: "獣{けもの}",
+        meaning: "Beast・Wild animal・Brute",
+        info: "Refers to four-legged wild animals or beasts, often used in literary or dramatic contexts, as in 獣道 (animal trail) and 野生の獣 (wild beast).",
+        components: [
+          { kanji: "獣", meaning: "Beast" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1159,
+        wordRuby: "権{けん}威{い}",
+        meaning: "Authority・Power・Prestige・Leading expert",
+        info: "A formal noun referring to institutional power and prestige, or a highly respected specialist in a field, commonly seen in 権威がある (to have authority) and 医学界の権威 (an authority in medicine).",
+        components: [
+          { kanji: "権", meaning: "Authority" },
+          { kanji: "威", meaning: "Intimidate" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1160,
+        wordRuby: "高{こう}騰{とう}",
+        meaning: "Soaring・Spiking・Steep price rise",
+        connector: "する",
+        info: "A formal noun and suru-verb used in economics and news to describe prices, costs, or stocks surging sharply, commonly seen in 原油価格の高騰 (soaring crude oil prices) and 物価が高騰する (prices spike).",
+        components: [
+          { kanji: "高", meaning: "High" },
+          { kanji: "騰", meaning: "Soar" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1161,
+        wordRuby: "購{こう}買{ばい}",
+        meaning: "Purchasing・Buying・Procurement",
+        connector: "する",
+        info: "A formal business and economic noun and suru-verb referring to buying goods or services, commonly seen in 購買意欲 (desire to purchase), 購買力 (purchasing power), and 購買部 (purchasing department).",
+        components: [
+          { kanji: "購", meaning: "Buy" },
+          { kanji: "買", meaning: "Buy" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1162,
+        wordRuby: "枯{こ}渇{かつ}",
+        meaning: "Run out of・Drying up・Depletion・Exhaustion・Running dry",
+        connector: "する",
+        info: "A formal noun and suru-verb referring to water, resources, funds, or creative ideas running completely dry, commonly seen in 資源が枯渇する (resources are depleted) and アイデアの枯渇 (running out of ideas).",
+        components: [
+          { kanji: "枯", meaning: "Wither" },
+          { kanji: "渇", meaning: "Thirst" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1163,
+        wordRuby: "ごく",
+        meaning: "Very・Extremely・Quite",
+        info: "A formal adverb equivalent to 非常に or とても, placed directly before adjectives or adverbs to emphasize degree, as in ごくわずか (very little), ごく普通 (completely ordinary), and ごく一部 (only a tiny part).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1164,
+        wordRuby: "志{こころざし}",
+        meaning: "Aspiration・Ambition・Resolve・Will・Goodwill",
+        info: "A formal, noble noun referring to a lofty life goal, determination, or heartfelt intention, commonly seen in 高い志を持つ (to hold high aspirations) and 志を同じくする (to share the same ideals).",
+        components: [
+          { kanji: "志", meaning: "Intention" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1165,
+        wordRuby: "こじれる",
+        meaning: "To get complicated・To worsen・To drag on・To turn sour",
+        info: "An intransitive ichidan verb describing negotiations, relationships, disputes, or illnesses becoming tangled, difficult to resolve, or worse over time, as in 問題がこじれる (the problem gets complicated).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1166,
+        wordRuby: "こつこつ",
+        meaning: "Steadily・Tirelessly・Diligently・Tap-tap",
+        connector: "と",
+        info: "An onomatopoeic adverb describing making consistent, patient effort bit by bit over time (こつこつ勉強する to study steadily), as well as the light tapping sound of heels or knocking.",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1167,
+        wordRuby: "こなす",
+        meaning: "To handle efficiently・To digest・To master・To get through",
+        info: "A transitive godan verb meaning to skillfully manage or complete a large volume of tasks (仕事をこなす to handle work smoothly), as well as to master a skill or language (日本語を使いこなす to command Japanese fluently).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1168,
+        wordRuby: "ごまかす",
+        meaning: "To cover up・To fudge・To deceive・To brush off・To cheat",
+        info: "A transitive godan verb meaning to conceal a mistake, hide one's true feelings, or manipulate numbers to avoid blame, as in 嘘をごまかす (to cover up a lie) and 笑ってごまかす (to laugh it off).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1169,
+        wordRuby: "細{こま}やかな",
+        meaning: "Attentive・Thoughtful・Delicate・Fine・Warm",
+        info: "A na-adjective describing careful, warm-hearted attention to detail, feelings, or hospitality, commonly seen in 細やかな気配り (thoughtful attentiveness) and 細やかな配慮 (delicate consideration).",
+        components: [
+          { kanji: "細", meaning: "Fine" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1170,
+        wordRuby: "凝{こ}る",
+        meaning: "To be elaborate・To be absorbed in・To obsess over・To become stiff",
+        info: "An intransitive godan verb meaning for muscles to stiffen (肩が凝る stiff shoulders), as well as to devote intense effort and passion to a hobby or detail (料理に凝る to be passionate about cooking).",
+        components: [
+          { kanji: "凝", meaning: "Congeal" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1171,
+        wordRuby: "最{さい}優{ゆう}先{せん}",
+        meaning: "Top priority・Highest priority",
+        connector: "する",
+        info: "A noun and suru-verb referring to the single most important task or matter that must be addressed before anything else, commonly seen in 安全を最優先する (to put safety first) and 最優先事項 (top priority item).",
+        components: [
+          { kanji: "最", meaning: "Utmost" },
+          { kanji: "優先", meaning: "Priority" },
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1172,
+        wordRuby: "さえる",
+        meaning: "To be wide awake・To be clear・To be sharp・To be lucid",
+        info: "An intransitive ichidan verb describing the mind, sky, colors, or wits being crisp and sharp (頭がさえる one's mind is sharp / 空がさえわたる the sky is crystal clear), and commonly used for being completely alert or unable to sleep (目がさえる to become wide awake).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1173,
+        wordRuby: "さかのぼる",
+        meaning: "To go back in time・To trace back・To go upstream・To apply retroactively",
+        info: "An intransitive godan verb meaning to move against a river's current (川をさかのぼる), or figuratively to trace history or records backward (歴史をさかのぼる to trace back through history).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1174,
+        wordRuby: "柵{さく}",
+        meaning: "Fence・Railing・Paling",
+        info: "Refers to a barrier made of wooden posts, metal bars, or wire built to enclose an area or keep people and animals out, commonly seen in 柵を越える (to climb over a fence) and 牧場の柵 (ranch fence).",
+        components: [
+          { kanji: "柵", meaning: "Fence" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1175,
+        wordRuby: "ささいな",
+        meaning: "Minor・Trivial・Trifling・Insignificant",
+        info: "A na-adjective describing very small mistakes, disagreements, or matters that are hardly worth worrying about, commonly seen in ささいなミス (a minor mistake) and ささいなことでケンカする (to argue over something trivial).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1176,
+        wordRuby: "さすが",
+        meaning: "As expected of・True to one's reputation・Impressive",
+        info: "An adverb and na-adjective expressing genuine admiration when someone lives up to their reputation or skill, as in さすがプロだ (as expected of a pro) and さすがにうまい (impressive as always).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1177,
+        wordRuby: "さすがに",
+        meaning: "Even so・Even for・As one might expect・Understandably・Truly",
+        info: "An adverb acknowledging that even under exceptional circumstances, a limit has been reached or a reaction is completely natural, as in さすがに疲れた (even I am tired now) and さすがにそれは無理だ (that really is impossible).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1178,
+        wordRuby: "さっぱり",
+        meaning: "Light and refreshing・Clean・Not at all・Completely",
+        connector: "と・する",
+        info: "An onomatopoeic adverb meaning refreshed and clean (シャワーを浴びてさっぱりした), light and non-greasy in flavor (さっぱりした味), or paired with negative verbs to mean not at all (さっぱりわからない have no idea).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1179,
+        wordRuby: "諭{さと}す",
+        meaning: "To reason with・To counsel gently・To persuade",
+        info: "A formal transitive godan verb meaning to calmly and kindly guide someone to understand their mistake or what is right without yelling, as in 子どもを諭す (to gently reason with a child).",
+        components: [
+          { kanji: "諭", meaning: "Admonish" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1180,
+        wordRuby: "山{さん}岳{がく}",
+        meaning: "Mountains・Mountain range・Alpine",
+        info: "A formal noun referring to rugged mountains and mountain ranges in general, commonly used in compounds such as 山岳地帯 (mountainous region), 山岳部 (mountaineering club), and 山岳救助 (mountain rescue).",
+        components: [
+          { kanji: "山", meaning: "Mountain" },
+          { kanji: "岳", meaning: "Peak" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1181,
+        wordRuby: "しかしながら",
+        meaning: "However・Nevertheless・Nonetheless",
+        info: "A formal, written conjunction equivalent to しかし or けれども, frequently used in essays, business emails, and official statements to introduce a contrasting point.",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1182,
+        wordRuby: "しきたり",
+        meaning: "Custom・Tradition・Convention・Established practice",
+        info: "Refers to long-standing social customs, family rules, or local traditions passed down through generations, commonly seen in 古いしきたり (old traditions) and しきたりに従う (to follow custom).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1183,
+        wordRuby: "じきに",
+        meaning: "Soon・Before long・Presently",
+        info: "An adverb indicating that something will happen in the very near future, similar in meaning to もうすぐ or まもなく, as in じきに雨がやむだろう (the rain will probably stop soon).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1184,
+        wordRuby: "慕{した}う",
+        meaning: "To look up to・To yearn for・To adore・To cherish",
+        info: "A transitive godan verb expressing deep affection, admiration, or longing for a mentor, parent, or loved one, as in 先生を慕う (to look up to a teacher) and 亡き母を慕う (to long for one's late mother).",
+        components: [
+          { kanji: "慕", meaning: "Admire" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1185,
+        wordRuby: "したがって",
+        meaning: "Therefore・Consequently・Accordingly・Thus",
+        info: "A formal logical conjunction used in writing, presentations, and news to introduce a conclusion drawn directly from the preceding reason or fact.",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1186,
+        wordRuby: "脂{し}肪{ぼう}",
+        meaning: "Fat・Body fat・Grease・Adipose",
+        info: "Refers to biological fat stored in the body or found in food, commonly seen in 体脂肪 (body fat), 内臓脂肪 (visceral fat), and 脂肪を燃やす (to burn fat).",
+        components: [
+          { kanji: "脂", meaning: "Fat" },
+          { kanji: "肪", meaning: "Fat" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1187,
+        wordRuby: "謝{しゃ}罪{ざい}",
+        meaning: "Apology・Apologizing",
+        info: "A formal noun and suru-verb referring to formally apologizing for a mistake, misconduct, or inconvenience, commonly seen in 謝罪会見 (apology press conference) and 心より謝罪する (to apologize sincerely).",
+        components: [
+          { kanji: "謝", meaning: "Apologize" },
+          { kanji: "罪", meaning: "Guilt" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1188,
+        wordRuby: "終{しゅう}始{し}",
+        meaning: "From beginning to end・Throughout・All along",
+        info: "A formal noun and adverb meaning continuously from start to finish, as in 終始無言だった (remained silent the entire time) and 終始一貫して (consistently from beginning to end).",
+        components: [
+          { kanji: "終", meaning: "End" },
+          { kanji: "始", meaning: "Begin" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1189,
+        wordRuby: "柔{じゅう}軟{なん}性{せい}",
+        meaning: "Flexibility・Adaptability・Suppleness",
+        info: "Refers both to physical flexibility (体の柔軟性) and the mental or organizational ability to adapt smoothly to changing situations, as in 柔軟性がある (to be flexible) and 柔軟性に富む (to be highly adaptable).",
+        components: [
+          { kanji: "柔軟", meaning: "Flexible" },
+          { kanji: "性", meaning: "Nature" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1190,
+        wordRuby: "趣{しゅ}旨{し}",
+        meaning: "Main point・Purpose・Intent",
+        info: "A formal noun referring to the core meaning, aim, or underlying intention of a speech, policy, rule, or event, commonly seen in 趣旨を説明する (to explain the purpose) and 趣旨に賛同する (to agree with the intent).",
+        components: [
+          { kanji: "趣", meaning: "Interest" },
+          { kanji: "旨", meaning: "Intention" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1191,
+        wordRuby: "純{じゅん}粋{すい}な",
+        meaning: "Pure・Genuine・Innocent・Unadulterated",
+        info: "A na-adjective describing feelings, motives, or substances free from impurities or ulterior motives, commonly seen in 純粋な気持ち (pure feelings) and 純粋に楽しむ (to enjoy purely).",
+        components: [
+          { kanji: "純", meaning: "Pure" },
+          { kanji: "粋", meaning: "Essence" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1192,
+        wordRuby: "衝{しょう}撃{げき}",
+        meaning: "Shock・Impact・Blow",
+        info: "Refers to both physical collision impact (衝撃を吸収する to absorb shock) and intense emotional surprise or devastation, as in 衝撃を受ける (to be shocked) and 衝撃的なニュース (shocking news).",
+        components: [
+          { kanji: "衝", meaning: "Collide" },
+          { kanji: "撃", meaning: "Strike" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1193,
+        wordRuby: "称{しょう}する",
+        meaning: "To call oneself・To claim to be・To pretend to be・Under the pretense of・To name",
+        info: "A formal suru-verb meaning to call something by a name, or to claim a title or excuse (often with doubt or skepticism). Frequently used as と称して meaning under the pretense of, as in 病気と称して休む (to take a day off under the pretense of being sick).",
+        components: [
+          { kanji: "称", meaning: "Appellation" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1194,
+        wordRuby: "徐{じょ}々{じょ}に",
+        meaning: "Gradually・Little by little・Slowly・Steadily",
+        info: "A formal adverb describing a steady, progressive change over time, similar to だんだん or 少しずつ, as in 徐々に回復する (to recover gradually) and 徐々に気温が上がる (the temperature rises gradually).",
+        components: [
+          { kanji: "徐", meaning: "Slow" },
+          { kanji: "々", meaning: "Iteration mark" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1195,
+        wordRuby: "しわざ",
+        meaning: "Doing・Act・Deed・Work",
+        info: "A noun referring to someone's act or deed, almost always carrying a negative nuance of mischief, blame, or wrongdoing, as in あいつのしわざだ (that's his doing) and 犯人のしわざ (the culprit's work).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1196,
+        wordRuby: "巣{す}",
+        meaning: "Nest・Lair・Hive・Web",
+        info: "Refers to a home built by birds, insects, or animals such as a bird's nest (鳥の巣), beehive (蜂の巣), or spider web (クモの巣).",
+        components: [
+          { kanji: "巣", meaning: "Nest" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1197,
+        wordRuby: "衰{すい}退{たい}",
+        meaning: "Decline・Decay・Deterioration・Weakening",
+        connector: "する",
+        info: "A formal noun and suru-verb describing the gradual weakening of a civilization, economy, industry, or physical function, as in 経済が衰退する (the economy declines) and 筋力の衰退 (decline in muscle strength).",
+        components: [
+          { kanji: "衰", meaning: "Decline" },
+          { kanji: "退", meaning: "Retreat" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1198,
+        wordRuby: "すがすがしい",
+        meaning: "Refreshing・Fresh・Crisp・Invigorating",
+        info: "An i-adjective describing crisp morning air, a clean atmosphere, or a revitalized mood after resting or resolving a problem, as in すがすがしい朝 (a refreshing morning) and すがすがしい気分 (a refreshed feeling).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1199,
+        wordRuby: "すくう",
+        meaning: "To scoop up・To ladle・To skim",
+        info: "A transitive godan verb meaning to lift liquid, grains, or small objects using a spoon, ladle, net, or cupped hands, as in 水を手ですくう (to scoop up water with one's hands) and スープをすくう (to ladle soup).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1200,
+        wordRuby: "ずっしり",
+        meaning: "Heavily・Weightily・Substantially",
+        connector: "と",
+        info: "An onomatopoeic adverb describing feeling a solid, noticeable weight in one's hands or stomach, as in ずっしり重い (heavily weighty) and ずっしりと手応えがある (to feel a solid heft or response).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1201,
+        wordRuby: "すべすべな",
+        meaning: "Smooth・Silky・Velvety",
+        info: "An onomatopoeic na-adjective describing a pleasant, sleek surface texture such as soft skin or polished wood, commonly seen in すべすべな肌 (smooth skin).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1202,
+        wordRuby: "澄{す}む",
+        meaning: "To become clear・To become transparent・To be lucid",
+        info: "An intransitive godan verb describing water, air, the sky, eyes, or a voice becoming pure, clear, and free of cloudiness or noise, as in 空気が澄んでいる (the air is crisp and clear) and 澄んだ声 (a clear voice).",
+        components: [
+          { kanji: "澄", meaning: "Clear" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1203,
+        wordRuby: "ずれ",
+        meaning: "Gap・Lag・Discrepancy・Misalignment・Shift",
+        info: "A noun referring to a physical misalignment, time lag, or difference in opinion, perception, or timing, commonly seen in 意見のずれ (difference in opinion) and 時間のずれ (time lag).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1204,
+        wordRuby: "せいぜい",
+        meaning: "At most・At best・To the utmost",
+        info: "An adverb used to emphasize a disappointing upper limit (せいぜい3人だろう at most probably three people), or sarcastically to tell someone to do their best (せいぜい頑張れ good luck trying).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1205,
+        wordRuby: "ぜい沢{たく}な",
+        meaning: "Luxurious・Extravagant・Lavish・Picky",
+        info: "A na-adjective describing expensive, indulgent goods or lifestyles (ぜい沢な食事 a lavish meal), as well as being overly demanding or spoiled (ぜい沢な悩み a luxury problem).",
+        components: [
+          { kanji: "ぜい", meaning: "Excessive" },
+          { kanji: "沢", meaning: "Abundance" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1206,
+        wordRuby: "せっぱつまる",
+        meaning: "To feel pressed・To be driven into a corner・To be desperate",
+        info: "An intransitive godan verb describing a situation where a deadline is imminent or one has no room left to maneuver, commonly seen in せっぱつまった状況 (a desperate situation) and 締め切りにせっぱつまる (pressed by a deadline).",
+        components: [
+          { kanji: "せっぱ", meaning: "Spacer" },
+          { kanji: "つまる", meaning: "Stuck" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1207,
+        wordRuby: "潜{せん}伏{ぷく}",
+        meaning: "Hiding・Concealment・Incubation・Lying low",
+        connector: "する",
+        info: "A formal noun and suru-verb referring to hiding from authorities or staying out of sight (犯人が潜伏する the culprit lies low), as well as a disease remaining dormant before symptoms appear (潜伏期間 incubation period).",
+        components: [
+          { kanji: "潜", meaning: "Submerge" },
+          { kanji: "伏", meaning: "Face down" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1208,
+        wordRuby: "捜{そう}査{さ}",
+        meaning: "Criminal investigation・Investigation",
+        connector: "する",
+        info: "A formal noun and suru-verb used specifically for police or authorities investigating a crime to gather evidence and find a suspect, commonly seen in 警察の捜査 (police investigation) and 捜査を進める (to proceed with an investigation).",
+        components: [
+          { kanji: "捜", meaning: "Search" },
+          { kanji: "査", meaning: "Investigate" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1209,
+        wordRuby: "そこそこ",
+        meaning: "Reasonably・Fairly・Decently・Moderately",
+        info: "An adverb and na-adjective describing something that is passable, decent, or average without being exceptional, commonly seen in そこそこ美味しい (fairly tasty) and そこそこの結果 (a decent result).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1210,
+        wordRuby: "そそる",
+        meaning: "To tempt・To stimulate・To arouse・To whet",
+        info: "A transitive godan verb meaning to stimulate curiosity, appetite, or desire, commonly seen in 食欲をそそる (to whet the appetite) and 興味をそそる (to pique one's curiosity).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1211,
+        wordRuby: "そもそも",
+        meaning: "In the first place・To begin with・Originally",
+        info: "An adverb and conjunction used to return to the fundamental premise, origin, or root of a matter, often to question an assumption, as in そもそもなぜそうしたのか (why did you do that in the first place?).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1212,
+        wordRuby: "耕{たがや}す",
+        meaning: "To till・To plow・To cultivate",
+        info: "A transitive godan verb meaning to turn and prepare soil for planting crops, commonly seen in 畑を耕す (to plow a field) and 田を耕す (to till a rice paddy).",
+        components: [
+          { kanji: "耕", meaning: "Till" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1213,
+        wordRuby: "蓄{たくわ}える",
+        meaning: "To store・To save up・To accumulate・To amass",
+        info: "A transitive ichidan verb meaning to put away money, food, energy, or knowledge for future use, commonly seen in お金を蓄える (to save up money) and 知識を蓄える (to accumulate knowledge).",
+        components: [
+          { kanji: "蓄", meaning: "Store" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1214,
+        wordRuby: "漂{ただよ}う",
+        meaning: "To drift・To float・To waft・To hang in the air",
+        info: "An intransitive godan verb describing objects drifting in water or air (雲が漂う), as well as scents or atmospheres filling a space (いい香りが漂う a nice aroma wafts / 不安な空気が漂う an uneasy atmosphere hangs in the air).",
+        components: [
+          { kanji: "漂", meaning: "Drift" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1215,
+        wordRuby: "たちまち",
+        meaning: "In an instant・Immediately・All of a sudden・Quickly",
+        info: "An adverb describing a change or event happening remarkably fast, commonly seen in たちまち広がる (to spread in no time) and たちまち人気になる (to become popular overnight).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1216,
+        wordRuby: "たどる",
+        meaning: "To follow・To trace・To track・To head toward",
+        info: "A transitive godan verb meaning to follow a path, clues, or memories (足跡をたどる to trace footprints / 記憶をたどる to search one's memory), or to progress toward a certain fate (悪化の一途をたどる to keep getting worse).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1217,
+        wordRuby: "だます",
+        meaning: "To deceive・To trick・To cheat・To fool",
+        info: "A transitive godan verb meaning to deliberately mislead someone into believing something false, as in 嘘をついてだます (to deceive with a lie) and だまされたと思って (just try it and see).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1218,
+        wordRuby: "賜{たまわ}る",
+        meaning: "To be granted・To be bestowed・To receive (humble)・To give (respect)",
+        info: "A very formal humble godan verb meaning to receive something from someone of much higher status, widely used in business correspondence and ceremonies, as in ご指導を賜る (to receive your guidance) and ご愛顧を賜り (thank you for your patronage).",
+        components: [
+          { kanji: "賜", meaning: "Grant" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1219,
+        wordRuby: "秩{ちつ}序{じょ}",
+        meaning: "Order・Public order・Discipline・System",
+        info: "A formal noun referring to organized structure and rules within society or a group, commonly seen in 秩序を守る (to maintain order) and 秩序が乱れる (order breaks down).",
+        components: [
+          { kanji: "秩", meaning: "Regularity" },
+          { kanji: "序", meaning: "Order" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1220,
+        wordRuby: "仲{ちゅう}裁{さい}",
+        meaning: "Arbitration・Mediation・Intervention",
+        connector: "する",
+        info: "A formal noun and suru-verb referring to stepping in as a neutral third party to settle a dispute or argument, commonly seen in 仲裁に入る (to step in to mediate) and 争いを仲裁する (to arbitrate a conflict).",
+        components: [
+          { kanji: "仲", meaning: "Fellow" },
+          { kanji: "裁", meaning: "Judgment" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1221,
+        wordRuby: "ちょくちょく",
+        meaning: "Frequently・Often・Every now and then",
+        info: "A casual adverb describing something that happens repeatedly or fairly often, similar in meaning to たびたび or しょっちゅう, as in ちょくちょく顔を出す (to drop by frequently).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1222,
+        wordRuby: "ちょっとした",
+        meaning: "Slight・Minor・Small・Little・Casual",
+        info: "A pre-noun adjectival referring to a small mistake, casual gift, or minor event, commonly seen in ちょっとしたミス (a minor mistake) and ちょっとしたお礼 (a small token of thanks).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1223,
+        wordRuby: "尽{つ}きる",
+        meaning: "To be used up・To run out・To be exhausted・To come to an end",
+        info: "An intransitive ichidan verb meaning for resources, strength, patience, or topics to run completely dry, commonly seen in 体力が尽きる (to run out of stamina) and 話が尽きない (to never run out of things to talk about).",
+        components: [
+          { kanji: "尽", meaning: "Exhaust" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1224,
+        wordRuby: "つくづく",
+        meaning: "Deeply・Keenly・Thoroughly・Really",
+        info: "An adverb expressing deep reflection or strongly realizing something from the bottom of one's heart, commonly paired with 思う or 感じる, as in つくづく思う (to deeply feel) and つくづく嫌になる (to get thoroughly fed up).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1225,
+        wordRuby: "努{つと}める",
+        meaning: "To make an effort・To endeavor・To strive・To try",
+        info: "An intransitive ichidan verb used with に to mean making a conscious effort toward a goal, as in 解決に努める (to strive for a resolution) and 健康維持に努める (to make an effort to stay healthy). Distinct from 勤める (to be employed at).",
+        components: [
+          { kanji: "努", meaning: "Toil" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1226,
+        wordRuby: "つなげる",
+        meaning: "To connect・To link・To tie together・To lead to",
+        info: "A transitive ichidan verb meaning to physically join things together (線をつなげる to connect a wire), or figuratively to link efforts to results or people to opportunities (次のチャンスにつなげる to lead to the next opportunity).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1227,
+        wordRuby: "募{つの}る",
+        meaning: "To grow stronger・To intensify・To recruit・To invite",
+        info: "An intransitive godan verb meaning for feelings or conditions to intensify (不安が募る anxiety grows / 寒さが募る the cold intensifies), and a transitive verb meaning to invite or solicit applications and contributions (参加者を募る to recruit participants).",
+        components: [
+          { kanji: "募", meaning: "Gather" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1228,
+        wordRuby: "潰{つぶ}す",
+        meaning: "To crush・To smash・To squash・To kill time・To bankrupt",
+        info: "A transitive godan verb meaning to physically crush or flatten something (空き缶を潰す to crush an empty can), as well as figuratively to pass time (時間をつぶす to kill time) or drive a business to ruin (会社を潰す).",
+        components: [
+          { kanji: "潰", meaning: "Crush" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1229,
+        wordRuby: "つまずく",
+        meaning: "To stumble・To trip・To suffer a setback・To fail",
+        info: "An intransitive godan verb meaning to catch one's foot and trip physically (石につまずく to trip on a stone), and figuratively to hit a snag or fail early in a project or career (計画の最初でつまずく to stumble at the start of a plan).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1230,
+        wordRuby: "つまむ",
+        meaning: "To pinch・To pick up with fingers・To nibble・To summarize",
+        info: "A transitive godan verb meaning to hold or pick up something small between one's fingertips (鼻をつまむ to pinch one's nose / 豆をつまむ to pick up beans), or to eat lightly as a snack (おつまみ snacks).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1231,
+        wordRuby: "貫{つらぬ}く",
+        meaning: "To penetrate・To stick to・To uphold",
+        info: "A formal transitive godan verb meaning to pass straight through something (矢が的を貫く an arrow pierces the target), and figuratively to maintain one's beliefs, attitude, or policy to the very end (信念を貫く to stick to one's convictions).",
+        components: [
+          { kanji: "貫", meaning: "Go through" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1232,
+        wordRuby: "停{てい}滞{たい}",
+        meaning: "Stagnation・Gridlock・Standstill・Stalling",
+        connector: "する",
+        info: "A formal noun and suru-verb referring to progress, traffic, air, or an economy slowing down or stopping completely, commonly seen in 経済の停滞 (economic stagnation) and 議論が停滞する (the discussion stalls).",
+        components: [
+          { kanji: "停", meaning: "Halt" },
+          { kanji: "滞", meaning: "Delayed" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1233,
+        wordRuby: "敵{てき}",
+        meaning: "Enemy・Opponent・Rival・Foe",
+        info: "Refers to an adversary in war, sports, business, or everyday rivalry, commonly seen in 敵を倒す (to defeat an enemy) and 敵に回す (to make an enemy of someone).",
+        components: [
+          { kanji: "敵", meaning: "Enemy" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1234,
+        wordRuby: "てきぱき",
+        meaning: "Efficiently・Promptly・Crisply",
+        connector: "と",
+        info: "An onomatopoeic adverb and suru-verb describing handling tasks, answering questions, or moving with swift, decisive efficiency, commonly seen in てきぱきと仕事をこなす (to handle work briskly).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1235,
+        wordRuby: "てっきり",
+        meaning: "Surely・Certainly・I was sure",
+        info: "An adverb used when expressing a strong assumption that turned out to be completely wrong, almost always paired with ～と思った or ～かと思った, as in てっきり今日が締め切りだと思った (I was sure today was the deadline).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1236,
+        wordRuby: "堂{どう}々{どう}",
+        meaning: "Confidently・Dignified・Openly・Imposing・Grand",
+        connector: "と",
+        info: "A formal taru-adjective and adverb describing acting with bold confidence and composure (堂々と話す to speak confidently) or appearing grand and impressive (堂々とした態度 a dignified attitude).",
+        components: [
+          { kanji: "堂", meaning: "Hall" },
+          { kanji: "々", meaning: "Iteration mark" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1237,
+        wordRuby: "とがめる",
+        meaning: "To blame・To reprimand・To reproach・To scold・To prick one's conscience",
+        info: "A transitive ichidan verb meaning to criticize, reprimand, or question someone's wrongdoing or mistake (遅刻をとがめる to reprimand someone for being late), as well as feeling guilty (良心がとがめる one's conscience bothers them).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1238,
+        wordRuby: "研{と}ぐ",
+        meaning: "To sharpen・To hone・To polish・To wash rice",
+        info: "A transitive godan verb meaning to sharpen blades on a whetstone (包丁を研ぐ to sharpen a kitchen knife), as well as to wash uncooked rice grains by rubbing them gently in water (米を研ぐ).",
+        components: [
+          { kanji: "研", meaning: "Polish" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1239,
+        wordRuby: "毒{どく}",
+        meaning: "Poison・Venom・Harm・Spite",
+        info: "Refers literally to toxic substances that harm or kill (毒を盛る to poison), and figuratively to spiteful words or harmful habits (口に毒がある to have a sharp tongue / 目に毒だ harmful to the eyes).",
+        components: [
+          { kanji: "毒", meaning: "Poison" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1240,
+        wordRuby: "とげ",
+        meaning: "Thorn・Splinter・Spine・Bite",
+        info: "Refers to sharp points on plants or wood (バラのとげ rose thorn / 指にとげが刺さる to get a splinter in one's finger), and figuratively to sharp, cutting sarcasm in speech (言葉にとげがある to have a sting in one's words).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1241,
+        wordRuby: "とっさに",
+        meaning: "Instinctively・At once・Instantly・On the spur of the moment・Reflexively",
+        info: "An adverb describing an immediate, split-second reaction or reply without time to think, commonly seen in とっさに判断する (to make a snap judgment) and とっさに避ける (to dodge instinctively).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1242,
+        wordRuby: "唱{とな}える",
+        meaning: "To advocate・To chant・To recite・To put forward",
+        info: "A transitive ichidan verb meaning to read aloud or chant prayers and spells (お経を唱える to chant sutras), and formally to advocate a theory, principle, or objection (反対を唱える to voice opposition / 新説を唱える to put forward a new theory).",
+        components: [
+          { kanji: "唱", meaning: "Sing" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1243,
+        wordRuby: "扉{とびら}",
+        meaning: "Door・Gate・Front page・Title page",
+        info: "Refers to a hinged or sliding door of a building, room, or cabinet (心の扉を開く to open one's heart), and in publishing to the title or front page of a book or chapter.",
+        components: [
+          { kanji: "扉", meaning: "Front door" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1244,
+        wordRuby: "戸{と}惑{まど}う",
+        meaning: "To be confused・To be perplexed・To be at a loss・To hesitate",
+        info: "An intransitive godan verb describing feeling confused or unsure how to react in an unexpected or unfamiliar situation, commonly seen in 突然の変化に戸惑う (to be bewildered by a sudden change).",
+        components: [
+          { kanji: "戸", meaning: "Door" },
+          { kanji: "惑う", meaning: "Confuse" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1245,
+        wordRuby: "とりわけ",
+        meaning: "Especially・Above all・In particular",
+        info: "A formal adverb equivalent to 特に, used to single out one item or example from a group for emphasis, commonly seen in とりわけ重要だ (especially important) and とりわけ寒い (particularly cold).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1246,
+        wordRuby: "どろどろ",
+        connector: "な・する",
+        meaning: "Muddy・Sludgy・Thick・Syrupy・Messy",
+        info: "An onomatopoeic adverb, na-adjective, and suru-verb describing muddy soil, thick viscous liquids, or messy, tangled human drama and scandals, as in どろどろの道 (muddy road) and どろどろの人間関係 (messy relationships).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1247,
+        wordRuby: "とんでもない",
+        meaning: "Incredible・Unthinkable・Outrageous・Absurd・Not at all",
+        info: "An i-adjective expressing shock at something unbelievable, absurd, or awful (とんでもないミス an outrageous mistake / とんでもない話 an absurd story), and also used politely to deny a compliment or apology (とんでもないです not at all).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1248,
+        wordRuby: "どんより",
+        meaning: "Gloomy・Overcast・Dull・Murky・Cloudy",
+        connector: "と・する",
+        info: "An onomatopoeic adverb and suru-verb describing heavily overcast skies, sluggish air, or dull, lifeless eyes, commonly seen in 空がどんより曇っている (the sky is heavily overcast) and どんよりした空気 (a gloomy atmosphere).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1249,
+        wordRuby: "なおさら",
+        meaning: "Even more・Even less・All the more・Still more",
+        info: "An adverb emphasizing that an already existing state, feeling, or degree becomes even stronger under a certain condition, as in 雨の日はなおさら寒い (it is even colder on rainy days) and なおさら分からない (I understand even less).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1250,
+        wordRuby: "嘆{なげ}く",
+        meaning: "To lament・To grieve・To bemoan・To deplore",
+        info: "A formal transitive godan verb expressing deep sorrow, regret, or frustration over a loss, decline, or unfortunate situation, commonly seen in 世の中を嘆く (to lament the state of the world) and 不運を嘆く (to bemoan one's bad luck).",
+        components: [
+          { kanji: "嘆", meaning: "Lament" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1251,
+        wordRuby: "なじむ",
+        meaning: "To fit in・To become familiar with・To blend in・To get used to",
+        info: "An intransitive godan verb describing gradually feeling comfortable in a new environment, group, or routine (職場になじむ to fit in at the workplace), as well as colors or flavors harmonizing nicely (肌になじむ to blend into the skin).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1252,
+        wordRuby: "為{な}す",
+        meaning: "To do・To accomplish・To form・To constitute",
+        info: "A formal literary transitive godan verb meaning to achieve a feat or form a state or structure, commonly seen in 偉業を為す (to accomplish a great feat) and 列を為す (to form a line).",
+        components: [
+          { kanji: "為", meaning: "Do" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1253,
+        wordRuby: "謎{なぞ}",
+        meaning: "Mystery・Riddle・Enigma・Puzzle",
+        info: "Refers to an unexplained event, secret, or riddle, commonly seen in 謎を解く (to solve a mystery) and 謎に包まれた (shrouded in mystery).",
+        components: [
+          { kanji: "謎", meaning: "Mystery" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1254,
+        wordRuby: "なつく",
+        meaning: "To become attached to・To grow fond of・To become tame",
+        info: "An intransitive godan verb used when animals or young children warm up to a person and become affectionate, as in 犬が私になつく (the dog grows attached to me) and 人になつきやすい (friendly and quick to warm up).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1255,
+        wordRuby: "なれなれしい",
+        meaning: "Overly familiar・Presumptuous・Too chummy",
+        info: "An i-adjective with a negative nuance describing someone who acts overly casual or intimate without proper respect or closeness, as in なれなれしい態度 (an overly familiar attitude).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1256,
+        wordRuby: "にぎわう",
+        meaning: "To be crowded with・To bustle with・To flourish",
+        info: "An intransitive godan verb describing a place lively and bustling with visitors, shoppers, or events, commonly seen in 観光客でにぎわう (to be bustling with tourists).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1257,
+        wordRuby: "担{にな}う",
+        meaning: "To bear・To carry on one's shoulders・To take charge of",
+        info: "A formal transitive godan verb meaning to carry a heavy responsibility, role, or future expectation, commonly seen in 責任を担う (to bear responsibility) and 将来を担う若者 (young people who carry the future).",
+        components: [
+          { kanji: "担", meaning: "Shouldering" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1258,
+        wordRuby: "忍{にん}耐{たい}",
+        meaning: "Patience・Perseverance・Endurance",
+        connector: "する",
+        info: "A formal noun and suru-verb referring to the ability to endure hardship, pain, or frustration calmly without giving up, commonly seen in 忍耐力 (perseverance/patience) and 忍耐強い (patient and persevering).",
+        components: [
+          { kanji: "忍", meaning: "Endure" },
+          { kanji: "耐", meaning: "Endure" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1259,
+        wordRuby: "ねだる",
+        meaning: "To beg for・To pester for・To coax・To wheedle",
+        info: "A transitive godan verb describing persistently asking someone close (often a child to a parent) for a gift, treat, or favor, as in おもちゃをねだる (to pester for a toy).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1260,
+        wordRuby: "練{ね}る",
+        meaning: "To work out・To knead・To refine・To polish",
+        info: "A transitive godan verb meaning to knead dough or clay (生地を練る), and figuratively to carefully develop and refine a plan, strategy, or draft (計画を練る to work out a plan).",
+        components: [
+          { kanji: "練", meaning: "Practice" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1261,
+        wordRuby: "逃{のが}れる",
+        meaning: "To escape・To evade・To avoid・To get away from",
+        info: "A formal intransitive ichidan verb meaning to slip away from danger, punishment, or responsibility, commonly seen in 責任から逃れる (to evade responsibility) and 危機を逃れる (to escape a crisis).",
+        components: [
+          { kanji: "逃", meaning: "Escape" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1262,
+        wordRuby: "臨{のぞ}む",
+        meaning: "To face・To attend・To approach・To take part in",
+        info: "A formal intransitive godan verb meaning to overlook a place (海に臨む to face the sea), or to step into an important event, test, or negotiation with a prepared mindset (試験に臨む to sit for an exam).",
+        components: [
+          { kanji: "臨", meaning: "Look to" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1263,
+        wordRuby: "のどかな",
+        meaning: "Peaceful・Tranquil・Calm・Idyllic",
+        info: "A na-adjective describing quiet, gentle, and pleasant weather, countryside scenery, or a slow-paced atmosphere, commonly seen in のどかな風景 (an idyllic landscape) and のどかな春の日 (a tranquil spring day).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1264,
+        wordRuby: "ののしる",
+        meaning: "To verbally abuse・To hurl insults at・To curse・To revile",
+        info: "A transitive godan verb meaning to scold or attack someone loudly using harsh, insulting language, as in 相手をののしる (to verbally abuse the other person).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1265,
+        wordRuby: "把{は}握{あく}",
+        meaning: "Grasp・Comprehension・Understanding・Control",
+        connector: "する",
+        info: "A formal noun and suru-verb meaning to thoroughly understand and keep track of facts, conditions, or a situation, commonly seen in 現状を把握する (to grasp the current situation) and 状況を把握する (to understand the circumstances).",
+        components: [
+          { kanji: "把", meaning: "Hold" },
+          { kanji: "握", meaning: "Grip" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1266,
+        wordRuby: "はかどる",
+        meaning: "To go smoothly・To make good progress・To move along well",
+        info: "An intransitive godan verb describing work, studying, or tasks proceeding efficiently and smoothly, commonly seen in 仕事がはかどる (work progresses smoothly) and 勉強がはかどらない (not making much progress studying).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1267,
+        wordRuby: "拍{はく}車{しゃ}をかける",
+        meaning: "To accelerate・To spur on・To speed up・To push forward",
+        info: "An idiomatic expression originally referring to using riding spurs on a horse, now widely used to mean intensifying or accelerating a trend, development, or decline, as in 少子化に拍車をかける (to accelerate the declining birthrate).",
+        components: [
+          { kanji: "拍", meaning: "Beat" },
+          { kanji: "車", meaning: "Car" },
+          { kanji: "かける", meaning: "Hang" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1268,
+        wordRuby: "はじく",
+        meaning: "To repel・To flick・To snap・To reject",
+        info: "A transitive godan verb meaning to snap or flick with fingers (指ではじく), repel water or oil (水をはじく), or move abacus beads (そろばんをはじく).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1269,
+        wordRuby: "はじける",
+        meaning: "To pop・To burst open・To split open・To be full of energy",
+        info: "An intransitive ichidan verb meaning to burst or pop open from internal pressure (ポップコーンがはじける popcorn pops), and figuratively to radiate lively energy (はじける笑顔 a bursting smile).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1270,
+        wordRuby: "羽{はね}",
+        meaning: "Feather・Wing・Shuttlecock",
+        info: "Refers to the feathers or wings of a bird or insect (羽を広げる to spread wings), and also appears in idioms like 羽を伸ばす (to relax and let loose).",
+        components: [
+          { kanji: "羽", meaning: "Wing" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1271,
+        wordRuby: "阻{はば}む",
+        meaning: "To block・To obstruct・To hinder・To prevent",
+        info: "A formal transitive godan verb meaning to stand in the way of progress, entry, or achievement, commonly seen in 行く手を阻む (to block the way) and 成長を阻む (to hinder growth).",
+        components: [
+          { kanji: "阻", meaning: "Block" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1272,
+        wordRuby: "浜{はま}辺{べ}",
+        meaning: "Beach・Seashore・Seaside",
+        info: "Refers to the sandy shoreline beside the sea, commonly used in scenic or literary contexts, as in 浜辺を歩く (to walk along the beach) and 静かな浜辺 (a quiet seashore).",
+        components: [
+          { kanji: "浜", meaning: "Beach" },
+          { kanji: "辺", meaning: "Area" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1273,
+        wordRuby: "ハマる",
+        meaning: "To be really into・To get hooked on・To be obsessed with・To fit snugly",
+        info: "A casual intransitive godan verb widely used to mean getting completely absorbed in a hobby, game, or show (ゲームにハマる to get hooked on a game), as well as fitting tightly into place.",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1274,
+        wordRuby: "はらはら",
+        meaning: "On edge・Anxiously・Fluttering・Nervously",
+        connector: "する",
+        info: "An onomatopoeic adverb and suru-verb describing watching something dangerous with breathless anxiety (はらはらしながら見守る), as well as light things like petals or tears falling gently (花びらがはらはら舞う).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1275,
+        wordRuby: "はるか",
+        meaning: "Distant・Far away・Far more・Long ago",
+        connector: "な",
+        info: "A formal na-adjective and adverb expressing vast distance in space, time, or degree, commonly seen in はるか遠く (far in the distance) and はるかに優れている (far superior).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1276,
+        wordRuby: "氾{はん}濫{らん}",
+        meaning: "Flooding・Overflow・Inundation・Deluge",
+        connector: "する",
+        info: "A formal noun and suru-verb describing rivers overflowing their banks (川が氾濫する), and figuratively an overwhelming flood of information or goods (情報の氾濫 information overload).",
+        components: [
+          { kanji: "氾", meaning: "Flood" },
+          { kanji: "濫", meaning: "Excessive" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1277,
+        wordRuby: "ひきつける",
+        meaning: "To attract・To fascinate・To draw in・To captivate",
+        info: "A transitive ichidan verb meaning to draw people's attention, interest, or affection, commonly seen in 観客をひきつける (to captivate the audience) and 魅力でひきつける (to attract with charm).",
+        components: [
+          { kanji: "ひく", meaning: "Attract" },
+          { kanji: "つける", meaning: "Attach" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1278,
+        wordRuby: "びくびく",
+        meaning: "Nervously・Timidly・Fearfully・On edge",
+        connector: "する",
+        info: "An onomatopoeic adverb and suru-verb describing acting nervously or trembling in constant fear of being scolded or failing, as in 怒られないかとびくびくする (to be nervously afraid of getting scolded).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1279,
+        wordRuby: "久{ひさ}しい",
+        meaning: "A long time since・Long-standing・Old",
+        info: "A formal i-adjective expressing that a long period has passed since something last happened, commonly seen in 久しい間 (for a long time) and 日本を離れて久しい (it has been a long time since leaving Japan).",
+        components: [
+          { kanji: "久", meaning: "Long time" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1280,
+        wordRuby: "ひたむきな",
+        meaning: "Earnest・Single-minded・Devoted・Wholehearted",
+        info: "A na-adjective describing someone pursuing a goal or person with pure, unwavering dedication and sincerity, commonly seen in ひたむきな努力 (earnest effort) and ひたむきな姿勢 (a single-minded attitude).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1281,
+        wordRuby: "飛{ひ}躍{やく}",
+        meaning: "Leap・Great progress・Rapid advance・Dramatic growth",
+        connector: "する",
+        info: "A formal noun and suru-verb referring to a dramatic jump in performance, growth, or development, commonly seen in 飛躍的な進歩 (rapid progress) and 世界へ飛躍する (to leap onto the global stage).",
+        components: [
+          { kanji: "飛", meaning: "Fly" },
+          { kanji: "躍", meaning: "Leap" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1282,
+        wordRuby: "ひらめき",
+        meaning: "Sudden inspiration・Flash of insight・Bright idea",
+        info: "A noun referring to a brilliant idea or solution that strikes unexpectedly in an instant, commonly seen in 突然のひらめき (a sudden flash of inspiration) and ひらめきが湧く (an idea sparks).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1283,
+        wordRuby: "吹{ふ}く",
+        meaning: "To blow・To play a wind instrument",
+        info: "An intransitive godan verb for wind moving (風が吹く the wind blows), and a transitive verb for blowing air with the mouth or playing wind instruments (笛を吹く to play a flute).",
+        components: [
+          { kanji: "吹", meaning: "Blow" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1284,
+        wordRuby: "ふさわしい",
+        meaning: "Well suited・Appropriate・Fitting・Worthy of",
+        info: "An i-adjective describing something that matches a role, occasion, or person perfectly, commonly used with に, as in リーダーにふさわしい (fitting for a leader) and 季節にふさわしい服 (clothes suited to the season).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1285,
+        wordRuby: "払{ふっ}拭{しょく}",
+        meaning: "Wiping out・Dispelling・Eliminating・Eradicating",
+        connector: "する",
+        info: "A formal noun and suru-verb meaning to completely clear away negative impressions, doubts, or bad habits, commonly seen in 不安を払拭する (to dispel anxiety) and 悪いイメージを払拭する (to wipe out a bad image).",
+        components: [
+          { kanji: "払", meaning: "Pay" },
+          { kanji: "拭", meaning: "Wipe" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1286,
+        wordRuby: "ふと",
+        meaning: "Suddenly・Casually・By chance・Unexpectedly",
+        info: "An adverb describing a thought, action, or glance occurring naturally and without deliberate intention, commonly seen in ふと思い出す (to suddenly recall) and ふと目をやる (to casually glance over).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1287,
+        wordRuby: "腐{ふ}敗{はい}",
+        meaning: "Spoil・Corruption・Decay・Decomposition・Rot",
+        info: "A formal noun and suru-verb referring both to organic matter spoiling (食べ物が腐敗する food decays) and to moral or political corruption within organizations or governments (政治の腐敗 political corruption).",
+        components: [
+          { kanji: "腐", meaning: "Spoil" },
+          { kanji: "敗", meaning: "Defeat" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1288,
+        wordRuby: "普{ふ}遍{へん}的{てき}な",
+        meaning: "Universal・General・Widespread・Ubiquitous",
+        info: "A formal na-adjective describing values, truths, or rules that apply broadly across all times, cultures, or situations, commonly seen in 普遍的な価値 (universal values) and 普遍的な真理 (universal truth).",
+        components: [
+          { kanji: "普", meaning: "Normalized" },
+          { kanji: "遍", meaning: "Everywhere" },
+          { kanji: "的", meaning: "Adj. suffix" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1289,
+        wordRuby: "ふわふわ",
+        meaning: "Fluffy・Soft・Light・Airy・Floating",
+        connector: "と",
+        info: "An onomatopoeic adverb and suru-verb describing soft, light textures like bread, clouds, or fur (ふわふわのパン fluffy bread), as well as floating gently or feeling unfocused (地に足がつかずふわふわする).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1290,
+        wordRuby: "へとへとな",
+        meaning: "Exhausted・Worn out・Dead tired・Drained",
+        info: "An onomatopoeic na-adjective describing being completely drained of physical or mental energy after intense effort or work, commonly seen in へとへとに疲れる (to be completely exhausted).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1291,
+        wordRuby: "弁{べん}償{しょう}",
+        meaning: "Compensation・Reimbursement・Restitution・Making up for",
+        connector: "する",
+        info: "A formal noun and suru-verb referring to paying money or providing compensation for damage, loss, or broken property, commonly seen in 損害を弁償する (to compensate for damages).",
+        components: [
+          { kanji: "弁", meaning: "Speech" },
+          { kanji: "償", meaning: "Compensate" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1292,
+        wordRuby: "報{ほう}酬{しゅう}",
+        meaning: "Reward・Compensation・Remuneration・Pay・Fee",
+        info: "A formal noun referring to money or payment given in return for work, services, or achievements, commonly seen in 報酬を受け取る (to receive compensation) and 成果に応じた報酬 (performance-based pay).",
+        components: [
+          { kanji: "報", meaning: "Return" },
+          { kanji: "酬", meaning: "Recompense" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1293,
+        wordRuby: "朗{ほが}らかな",
+        meaning: "Cheerful・Sunny・Bright・Jolly・Merry",
+        info: "A na-adjective describing a warm, bright, and pleasant personality, expression, or weather, commonly seen in 朗らかな性格 (a cheerful personality) and 朗らかな笑顔 (a bright smile).",
+        components: [
+          { kanji: "朗", meaning: "Clear" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1294,
+        wordRuby: "ほぐれる",
+        meaning: "To loosen・To relax・To untangle・To soften",
+        info: "An intransitive ichidan verb meaning for knots or tight muscles to loosen (肩のこりがほぐれる shoulder stiffness eases), and figuratively for tension or nervousness to melt away (緊張がほぐれる tension eases).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1295,
+        wordRuby: "ぼける",
+        meaning: "To blur・To become forgetful・To be out of focus・To play the fool",
+        info: "An intransitive ichidan verb describing a photo or vision losing sharpness (ピントがぼける to go out of focus), growing senile or forgetful, or intentionally saying something silly in comedy.",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1296,
+        wordRuby: "母{ぼ}国{こく}",
+        meaning: "Home country・Native land・Motherland",
+        info: "A formal noun referring to the country where one was born or holds citizenship, commonly seen in 母国に帰る (to return to one's home country) and 母国語 (native language).",
+        components: [
+          { kanji: "母", meaning: "Mother" },
+          { kanji: "国", meaning: "Country" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1297,
+        wordRuby: "ほぼ",
+        meaning: "Almost・Nearly・Roughly・For the most part",
+        info: "An adverb indicating that something is very close to complete, exact, or universal, similar to ほとんど, as in ほぼ完了した (almost completed) and ほぼ毎日 (almost every day).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1298,
+        wordRuby: "ぼやく",
+        meaning: "To mutter・To grumble・To complain・To whine",
+        info: "An intransitive and transitive godan verb describing quietly complaining or grumbling to oneself or others out of dissatisfaction, as in 不満をぼやく (to grumble about dissatisfaction).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1299,
+        wordRuby: "ほんの",
+        meaning: "Mere・Just・Only・A little",
+        info: "A pre-noun adjectival used to emphasize how small, slight, or humble an amount, time, or gesture is, commonly seen in ほんの少し (just a little) and ほんの気持ち (just a small token of appreciation).",
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1300,
+        wordRuby: "賄{まかな}う",
+        meaning: "To cover・To finance・To supply・To provide meals",
+        info: "A formal transitive godan verb meaning to cover expenses or supply necessary resources (費用を賄う to cover costs / 自給自足で賄う to supply oneself), as well as to cook and serve meals for a group.",
+        components: [
+          { kanji: "賄", meaning: "Provide" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1301,
+        wordRuby: "まぎらわしい",
+        meaning: "Confusing・Misleading・Ambiguous・Easy to mix up",
+        info: "An i-adjective describing words, signs, appearances, or instructions that look or sound so similar they easily cause mistakes, commonly seen in まぎらわしい表現 (a confusing expression).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1302,
+        wordRuby: "まく",
+        meaning: "To sow・To scatter・To sprinkle・To spray",
+        info: "A transitive godan verb meaning to disperse seeds over soil (種をまく to sow seeds), as well as sprinkling water, salt, or powder over an area (水をまく to sprinkle water).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1303,
+        wordRuby: "まずい",
+        meaning: "Bad-tasting・Awkward・Unfavorable・Bad・Clumsy",
+        info: "An i-adjective meaning unpleasant in flavor (味がまずい), as well as colloquially describing a bad, awkward, or risky situation (このままではまずい this is bad / まずいタイミングで来た came at an awkward time).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1304,
+        wordRuby: "招{まね}く",
+        meaning: "To invite・To beckon・To cause・To bring about",
+        info: "A transitive godan verb meaning to invite someone to an event or home (客を招く to invite guests), and formally to trigger an unwanted result (誤解を招く to invite misunderstanding / 事故を招く to cause an accident).",
+        components: [
+          { kanji: "招", meaning: "Invite" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1305,
+        wordRuby: "丸{まる}ごと",
+        meaning: "Whole・Entirely・Intact・As a whole",
+        info: "An adverb and noun meaning completely intact without cutting, peeling, or omitting any part, commonly seen in りんごを丸ごと食べる (to eat an apple whole) and データが丸ごと消える (all data disappears completely).",
+        components: [
+          { kanji: "丸", meaning: "Round" },
+          { kanji: "ごと", meaning: "Every" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1306,
+        wordRuby: "惨{みじ}めな",
+        meaning: "Miserable・Pathetic・Pitiful・Wretched",
+        info: "A na-adjective describing a deeply sad, humiliating, or pitiful state, appearance, or feeling, commonly seen in 惨めな思いをする (to feel miserable/humiliated) and 惨めな姿 (a pathetic sight).",
+        components: [
+          { kanji: "惨", meaning: "Miserable" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1307,
+        wordRuby: "みずみずしい",
+        meaning: "Fresh and juicy・Vibrant・Youthful・Dewy",
+        info: "An i-adjective describing fruits and vegetables brimming with moisture and freshness (みずみずしい野菜), as well as youthful skin, energy, or a fresh artistic sensibility (みずみずしい感性).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1308,
+        wordRuby: "みっちり",
+        meaning: "Intensively・Thoroughly・Packed tightly・Fully",
+        info: "An adverb describing doing something thoroughly and intensely without slacking off (みっちり鍛える to train intensively), or a schedule being tightly packed (予定がみっちり詰まっている).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1309,
+        wordRuby: "民{みん}宿{しゅく}",
+        meaning: "Guesthouse・Private lodging・Family-run inn・Guesthouse",
+        info: "Refers to a modest, home-style lodging run by a local family, typically offering home-cooked meals and a casual atmosphere, commonly found in rural or coastal tourist areas.",
+        components: [
+          { kanji: "民", meaning: "Citizen" },
+          { kanji: "宿", meaning: "Inn" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1310,
+        wordRuby: "矛{む}盾{じゅん}",
+        meaning: "Contradiction・Inconsistency・Paradox",
+        connector: "する",
+        info: "A formal noun and suru-verb describing two statements, actions, or facts that directly conflict with each other, commonly seen in 矛盾が生じる (a contradiction arises) and 話が矛盾している (the story is inconsistent).",
+        components: [
+          { kanji: "矛", meaning: "Spear" },
+          { kanji: "盾", meaning: "Shield" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1311,
+        wordRuby: "むなしい",
+        meaning: "Empty・Hollow・Futile・In vain・Meaningless",
+        info: "An i-adjective expressing a deep sense of emptiness, loneliness, or feeling that one's effort amounted to nothing, commonly seen in むなしい気持ち (a hollow feeling) and むなしい努力 (effort in vain).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1312,
+        wordRuby: "めきめき",
+        meaning: "Remarkably・Rapidly・By leaps and bounds",
+        connector: "と",
+        info: "An onomatopoeic adverb describing rapid, noticeable improvement in ability, skill, or strength, commonly seen in めきめき上達する (to improve by leaps and bounds) and めきめき力をつける.",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1313,
+        wordRuby: "めっきり",
+        meaning: "Noticeably・Remarkably・Decidedly",
+        info: "An adverb used to highlight a sudden, unmistakable change in weather, temperature, health, or frequency, commonly seen in めっきり寒くなった (it has gotten noticeably colder) and めっきり減る.",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1314,
+        wordRuby: "めったに 〜 ない",
+        meaning: "Rarely・Not very often",
+        info: "An adverb always paired with a negative verb ending to indicate that something happens very infrequently, as in めったに外食しない (I rarely eat out) and めったにないチャンス (a rare opportunity).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1315,
+        wordRuby: "もしくは",
+        meaning: "Or・Otherwise・Alternatively",
+        info: "A formal conjunction used in written documents, business emails, and legal text to connect two options or alternatives, more formal than または or あるいは.",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1316,
+        wordRuby: "もたらす",
+        meaning: "To bring about・To cause・To produce・To result in",
+        info: "A formal transitive godan verb meaning to cause a significant result, benefit, or harm, commonly seen in 利益をもたらす (to bring profit) and 被害をもたらす (to cause damage).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1317,
+        wordRuby: "もどかしい",
+        meaning: "Frustrating・Irritating・Impatient・Tantalizing",
+        info: "An i-adjective describing the frustrated feeling when something moves too slowly or you cannot express yourself or act as smoothly as you wish, as in うまく伝えられなくてもどかしい (frustrated at not being able to convey it well).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1318,
+        wordRuby: "もはや",
+        meaning: "Already・No longer・Now",
+        info: "A formal adverb emphasizing that a situation has passed a point of no return or changed completely, often paired with negatives, as in もはや手遅れだ (it is already too late) and もはや限界だ (it is now at the limit).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1319,
+        wordRuby: "もめる",
+        meaning: "To argue・To quarrel・To dispute・To have trouble",
+        info: "An intransitive ichidan verb describing people disagreeing, fighting, or getting into disputes over an issue, commonly seen in お金のことでもめる (to argue over money) and 意見がもめる.",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1320,
+        wordRuby: "もろい",
+        meaning: "Fragile・Brittle・Frail・Vulnerable",
+        info: "An i-adjective describing materials that break or crumble easily (もろいガラス fragile glass), as well as mental fragility or emotional vulnerability (涙もろい easily moved to tears / 精神的にもろい).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1321,
+        wordRuby: "屋{や}敷{しき}",
+        meaning: "Mansion・Estate・Residence・Manor",
+        info: "Refers to a large house with spacious grounds, historically belonging to samurai or wealthy families, and now also used for grand residences, as in 大きな屋敷 (a large mansion).",
+        components: [
+          { kanji: "屋", meaning: "House" },
+          { kanji: "敷", meaning: "Spread" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1322,
+        wordRuby: "やや",
+        meaning: "Slightly・Somewhat・A little・Rather",
+        info: "A formal adverb commonly used in writing, news, and weather reports to indicate a small degree, more formal than 少し or ちょっと, as in やや寒い (slightly cold) and やや遅れる (to be slightly delayed).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1323,
+        wordRuby: "ややこしい",
+        meaning: "Complicated・Confusing・Tangled・Convoluted",
+        info: "An i-adjective describing procedures, rules, relationships, or explanations that are unnecessarily messy and hard to follow, commonly seen in ややこしい問題 (a complicated problem) and 話がややこしくなる.",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1324,
+        wordRuby: "勇{ゆう}敢{かん}な",
+        meaning: "Brave・Courageous・Bold・Heroic",
+        info: "A na-adjective describing facing danger, fear, or difficult challenges without backing down, commonly seen in 勇敢に戦う (to fight bravely) and 勇敢な行動 (a courageous action).",
+        components: [
+          { kanji: "勇", meaning: "Courage" },
+          { kanji: "敢", meaning: "Daring" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1325,
+        wordRuby: "ゆがむ",
+        meaning: "To become distorted・To warp・To bend・To twist",
+        info: "An intransitive godan verb describing a shape, frame, or object losing its straight form (枠がゆがむ the frame warps), as well as figuratively for a personality or judgment to become twisted (性格がゆがむ).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1326,
+        wordRuby: "ゆがめる",
+        meaning: "To distort・To warp・To twist・To bend",
+        info: "A transitive ichidan verb meaning to intentionally twist or deform a physical object, expression, or the truth, commonly seen in 顔をゆがめる (to grimace/contort one's face) and 事実をゆがめる (to distort the facts).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1327,
+        wordRuby: "委{ゆだ}ねる",
+        meaning: "To entrust・To leave to・To hand over・To commit",
+        info: "A formal transitive ichidan verb meaning to leave a decision, judgment, or task entirely in someone else's hands, commonly seen in 判断を委ねる (to leave the judgment to someone) and 運命に身を委ねる (to surrender oneself to fate).",
+        components: [
+          { kanji: "委", meaning: "Entrust" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1328,
+        wordRuby: "ゆったり",
+        meaning: "Relaxed・Comfortable・Roomy・Leisurely",
+        connector: "と・する",
+        info: "An adverb and suru-verb describing having plenty of physical space or loose-fitting clothes (ゆったりした服 roomy clothes), as well as taking one's time calmly without rushing (ゆったりと過ごす to spend time leisurely).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1329,
+        wordRuby: "ゆとり",
+        meaning: "Room・Leeway・Margin・Composure・Flexibility",
+        info: "A noun referring to having comfortable extra space in time, money, schedule, or one's mind, commonly seen in 時間にゆとりを持つ (to leave plenty of time) and 心のゆとり (peace of mind/emotional leeway).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1330,
+        wordRuby: "緩{ゆる}やかな",
+        meaning: "Gentle・Gradual・Mild・Loose・Lenient",
+        info: "A na-adjective describing a gentle slope or curve (緩やかな坂 a gentle slope), a gradual pace of change (緩やかな回復 a gradual recovery), or rules and controls that are not overly strict (緩やかな規制).",
+        components: [
+          { kanji: "緩", meaning: "Loosen" }
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      },
+      {
+        id: 1331,
+        wordRuby: "横{よこ}になる",
+        meaning: "To lie down・To stretch out",
+        info: "A common idiomatic expression meaning to lay one's body horizontally to rest or sleep, as in 少し横になる (to lie down for a bit) and ソファで横になる (to lie down on the sofa).",
+        components: [
+          { kanji: "横", meaning: "Sideways" },
+          { kanji: "なる", meaning: "Become" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1332,
+        wordRuby: "余{よ}波{は}",
+        meaning: "Aftermath・Repercussion・Ripple effect・Secondary effect",
+        info: "A formal noun referring to lingering effects or secondary impacts caused by a major event, disaster, or economic shift, commonly seen in 台風の余波 (aftermath of a typhoon) and 不況の余波を受ける (to suffer the ripple effects of a recession).",
+        components: [
+          { kanji: "余", meaning: "Extra" },
+          { kanji: "波", meaning: "Waves" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1333,
+        wordRuby: "よほど",
+        meaning: "Very・Considerably・Extremely・Greatly",
+        info: "An adverb emphasizing a remarkable or unusually high degree, often followed by a reason or consequence, as in よほど疲れていたらしい (must have been really tired) and よほどのことがない限り (unless something extraordinary happens).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1334,
+        wordRuby: "よみがえる",
+        meaning: "To revive・To come back to life・To resurface・To be restored",
+        info: "An intransitive godan verb meaning to return from the dead in fantasy or metaphor, as well as for old memories, feelings, or vitality to come flooding back, commonly seen in 記憶がよみがえる (memories come flooding back).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1335,
+        wordRuby: "冷{れい}静{せい}な",
+        meaning: "Calm・Composed・Level-headed・Cool",
+        info: "A na-adjective describing staying rational, quiet, and unshaken in an emergency or tense situation, commonly seen in 冷静な判断 (calm judgment) and 冷静に対応する (to respond calmly).",
+        components: [
+          { kanji: "冷", meaning: "Cold" },
+          { kanji: "静", meaning: "Quiet" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1336,
+        wordRuby: "ろくに〜ない",
+        meaning: "Not ~ enough・Not properly・Hardly・Scarcely",
+        info: "An adverb always paired with a negative verb ending to criticize or lament that an action was done insufficiently or not at all, as in ろくに寝ていない (haven't slept properly) and ろくに話も聞かない (hardly even listens).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1337,
+        wordRuby: "わくわく",
+        meaning: "Excited・Thrilled・Pumped・Expectant",
+        connector: "する",
+        info: "An onomatopoeic adverb and suru-verb expressing happy, fluttering anticipation before something fun or new, commonly seen in 旅行の前日はわくわくする (to feel excited the day before a trip).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1338,
+        wordRuby: "災{わざわ}い",
+        meaning: "Disaster・Calamity・Misfortune・Trouble",
+        info: "A formal noun referring to great misfortune, natural disasters, or trouble brought upon oneself, commonly seen in the proverb 災い転じて福となす (turn a misfortune into a blessing).",
+        components: [
+          { kanji: "災", meaning: "Disaster" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1339,
+        wordRuby: "わざわざ",
+        meaning: "Going out of one's way・On purpose・Deliberately・Specially",
+        info: "An adverb expressing taking extra effort or doing something on purpose that is not strictly necessary. Used to show appreciation (わざわざありがとうございます thank you for going out of your way) or to note unnecessary trouble (わざわざ行く必要はない there is no need to go out of your way). Distinct from わざと, which means on purpose with a mischievous or negative intent.",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1340,
+        wordRuby: "わずか",
+        connector: "な",
+        meaning: "Only・Slightly・Merely・Slight・Tiny",
+        info: "A na-adjective and adverb emphasizing how remarkably small an amount, duration, or difference is, commonly seen in わずか5分で (in just 5 minutes) and わずかな違い (a slight difference).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1341,
+        wordRuby: "わな",
+        meaning: "Trap・Snare・Trick",
+        info: "Refers both to a physical device for catching animals (わなを仕掛ける to set a trap) and figuratively to a deceptive scheme or pitfall (わなにはまる to fall into a trap).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1342,
+        wordRuby: "我{われ}々{われ}",
+        meaning: "We・Us",
+        info: "A formal first-person plural pronoun commonly used in speeches, essays, business presentations, and news to refer to a group, organization, or humanity as a whole, as in 我々の目標 (our goal).",
+        components: [
+          { kanji: "我", meaning: "I" },
+          { kanji: "々", meaning: "Iteration mark" },
+        ],
+        example: "",
+        exampleMeaning: "",
+        important: true
+      }
+    ],
+  },
+  "Katakana Words": {
+    meaning: "",
+    words: [
+      {
+        id: 1357,
+        wordRuby: "クレーム",
+        meaning: "Complaint・Claim・Grievance",
+        info: "Refers to a customer complaint, grievance, or formal objection regarding a product or service, commonly seen in クレームを入れる (to file a complaint) and クレーム対応 (complaint handling).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1380,
+        wordRuby: "デマ",
+        meaning: "False humor・Fake news・Misinformation・Disinformation",
+        info: "Short for デマゴギー (demagogy), referring to baseless rumors or fabricated information spread to mislead or cause panic, commonly seen in デマを流す (to spread a false rumor) and デマに惑わされる (to be misled by misinformation).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1387,
+        wordRuby: "バリアフリー",
+        meaning: "Accessible・Wheelchair accessible・Barrier-free",
+        info: "A wasei-eigo term describing facilities, buildings, or transit designed without physical obstacles so elderly people and people with disabilities can move freely, commonly seen in バリアフリー化 (making accessible).",
+        components: [
+          { kanji: "バリア", meaning: "Barrier" },
+          { kanji: "フリー", meaning: "Free" }
+        ],
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1388,
+        wordRuby: "パンク",
+        meaning: "Flat tire・Puncture",
+        connector: "する",
+        info: "A noun and suru-verb referring to a tire going flat (タイヤがパンクする), as well as figuratively when a system, schedule, or mind becomes completely overwhelmed and breaks down (頭がパンクしそう my brain is about to explode).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1389,
+        wordRuby: "ピント",
+        meaning: "Focus・Point of focus",
+        info: "From the Dutch word for point, used primarily for camera lens focus (ピントを合わせる to adjust focus / ピントがぼける to go out of focus), and figuratively for staying on point in a conversation (ピントがずれている to be off the mark).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1394,
+        wordRuby: "マスコミ",
+        meaning: "Mass communication・Mass media",
+        info: "Short for マスコミュニケーション (mass communication), referring collectively to television, newspapers, radio, and news outlets, commonly seen in マスコミに取り上げられる (to be covered by the media).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1399,
+        wordRuby: "ヨット",
+        meaning: "Yacht",
+        info: "Refers to a sailing boat or pleasure craft powered by wind or engine, commonly used for racing or leisure cruising, as in ヨットに乗る (to ride a yacht) and ヨットハーバー (yacht harbor).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1403,
+        wordRuby: "リストアップ",
+        meaning: "List up・Make a list・Compiling a list",
+        info: "A wasei-eigo noun and suru-verb meaning to compile names, items, or tasks into an organized list, commonly seen in 問題点をリストアップする (to list the issues).",
+        connector: "する",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1406,
+        wordRuby: "リフォーム",
+        meaning: "Renovation・Remodeling・Refurbishing・Reform",
+        info: "A noun and suru-verb referring specifically to repairing, updating, or remodeling a house, room, or clothing, as in 家をリフォームする (to renovate a house) and キッチンのリフォーム (kitchen remodel).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1409,
+        wordRuby: "レース",
+        meaning: "Race・Competition・Lace",
+        info: "Refers to a speed competition (カーレース car race / 選挙レース election race), or delicate decorative fabric and curtains (レースのカーテン lace curtains).",
+        example: "",
+        exampleMeaning: ""
+      },
+      {
+        id: 1411,
+        wordRuby: "ロス",
+        meaning: "Loss・Waste・Time loss",
+        connector: "する",
+        info: "A noun referring to wasted time, energy, money, or materials, commonly seen in タイムロス (time loss), フードロス (food waste), and ロスを減らす (to reduce waste).",
+        example: "",
+        exampleMeaning: ""
+      },
+    ],
+  },
 };
