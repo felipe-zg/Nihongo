@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useMemo } from "react";
 import FastPass from "./FastPass";
 import { JLPT_N1_FASTPASS_TANGO, JLPT_N2_FASTPASS_TANGO, N1ExtraWords, N2ExtraWords } from "../../consts";
 import { parseRuby } from "../../utils/music/rubyParser";
@@ -20,6 +20,25 @@ const FastPassPage: React.FC = () => {
   const [importantOnly, setImportantOnly] = React.useState(false);
   const [randomWords, setRandomWords] = React.useState(false);
   const [numberOfImportantWords, setNumberOfImportantWords] = React.useState(0);
+
+  const allSearchableItems = useMemo(() => [
+    JLPT_N1_FASTPASS_TANGO,
+    JLPT_N2_FASTPASS_TANGO,
+    N1ExtraWords,
+    N2ExtraWords
+  ].reduce((acc, current) => {
+    for (const [key, value] of Object.entries(current)) {
+      acc[key] = acc[key]
+        ? {
+            ...acc[key],
+            ...value,
+            words: [...acc[key].words, ...value.words]
+          }
+        : value;
+    }
+
+    return acc;
+  }, {} as Record<string, TangoEntry>), []);
 
   const openPrintPage = () => {
     const printWindow = window.open(`/printable/fastpass?startId=${startId}&endId=${endId}`, "_blank");
@@ -69,15 +88,15 @@ const FastPassPage: React.FC = () => {
 
   const runFilter = (filter: string): boolean => {
     if (!filter) return false;
-    let allSearchableItems = { ...JLPT_N1_FASTPASS_TANGO, ...JLPT_N2_FASTPASS_TANGO, ...N1ExtraWords, ...N2ExtraWords };
+
     let foundWord = checkIfItemExists(allSearchableItems, filter);
+
     if (foundWord) {
       setFilteredWord(foundWord);
       return true;
     }
     return false;
   };
-
 
   const availableIds = React.useMemo(() => {
     return Object.values(vocabularyList)
